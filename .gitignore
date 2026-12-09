@@ -11,3 +11,9 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+
+# Local Python development
+.venv/
+build/
+dist/
+*.egg-info/
