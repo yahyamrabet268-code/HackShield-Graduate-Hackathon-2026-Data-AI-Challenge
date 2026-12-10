@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-3279
+Vehicle: fictional model VC-03
+Damaged parts: rear left door
+Subtotal: EUR 3,375.88
+VAT: EUR 675.17
+Total amount (incl. VAT): EUR 4,051.05
+Estimate date: 2026-10-14

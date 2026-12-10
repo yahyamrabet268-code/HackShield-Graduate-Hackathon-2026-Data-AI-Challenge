@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-563
+Vehicule: modele fictif VC-02
+Zone: front right door, right mirror
+Montant HT: 633.29 EUR
+TVA (20%): 126.66 EUR
+Montant total TTC: 759.95 EUR
+Date du devis: 2026-07-24

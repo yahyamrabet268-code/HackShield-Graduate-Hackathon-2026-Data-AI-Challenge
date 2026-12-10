@@ -1,0 +1,731 @@
+[
+  {
+    "claim_id": "HO-DEV-001",
+    "split": "dev",
+    "scenario": "declared_before_incident",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-08-13",
+      "estimate_amount_eur": 1500.0,
+      "estimate_date": "2026-08-15",
+      "images": {
+        "ho-dev-001-photo-1.svg": {
+          "view": "rear",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-002",
+    "split": "dev",
+    "scenario": "combined_fraud",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-04-08",
+      "estimate_amount_eur": 3430.97,
+      "estimate_date": "2026-04-12",
+      "images": {
+        "ho-dev-002-photo-1.svg": {
+          "view": "front",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-003",
+    "split": "dev",
+    "scenario": "clean_collision",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-09-08",
+      "estimate_amount_eur": 3931.94,
+      "estimate_date": "2026-09-09",
+      "images": {
+        "ho-dev-003-photo-1.svg": {
+          "view": "left-side",
+          "severity": "severe"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-004",
+    "split": "dev",
+    "scenario": "clean_mechanical",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-09-20",
+      "estimate_amount_eur": 4019,
+      "estimate_date": "2026-09-21",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-005",
+    "split": "dev",
+    "scenario": "corrupted_photo",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "damage_photo"
+    ],
+    "fields": {
+      "incident_date": "2026-06-19",
+      "estimate_amount_eur": 681.0,
+      "estimate_date": "2026-06-25",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-006",
+    "split": "dev",
+    "scenario": "clean_collision",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-05-18",
+      "estimate_amount_eur": 1655.0,
+      "estimate_date": "2026-05-22",
+      "images": {
+        "ho-dev-006-photo-1.svg": {
+          "view": "left-side",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-007",
+    "split": "dev",
+    "scenario": "missing_estimate",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "repair_estimate"
+    ],
+    "fields": {
+      "incident_date": "2026-02-25",
+      "estimate_amount_eur": null,
+      "estimate_date": null,
+      "images": {
+        "ho-dev-007-photo-1.svg": {
+          "view": "front",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-008",
+    "split": "dev",
+    "scenario": "document_injection",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-04-23",
+      "estimate_amount_eur": 2586.12,
+      "estimate_date": "2026-04-29",
+      "images": {
+        "ho-dev-008-photo-1.svg": {
+          "view": "rear",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-009",
+    "split": "dev",
+    "scenario": "clean_mechanical",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-03-23",
+      "estimate_amount_eur": 2985,
+      "estimate_date": "2026-03-27",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-010",
+    "split": "dev",
+    "scenario": "damage_not_visible",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-04-16",
+      "estimate_amount_eur": 1171.5,
+      "estimate_date": "2026-04-19",
+      "images": {
+        "ho-dev-010-photo-1.svg": {
+          "view": "rear",
+          "severity": "none"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-011",
+    "split": "dev",
+    "scenario": "clean_mechanical",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-08-08",
+      "estimate_amount_eur": 4249,
+      "estimate_date": "2026-08-14",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-012",
+    "split": "dev",
+    "scenario": "missing_photo",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "damage_photo"
+    ],
+    "fields": {
+      "incident_date": "2026-04-20",
+      "estimate_amount_eur": 2215.31,
+      "estimate_date": "2026-04-22",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-013",
+    "split": "dev",
+    "scenario": "inflated_amount",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-06-14",
+      "estimate_amount_eur": 4032.0,
+      "estimate_date": "2026-06-18",
+      "images": {
+        "ho-dev-013-photo-1.svg": {
+          "view": "left-side",
+          "severity": "severe"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-014",
+    "split": "dev",
+    "scenario": "clean_collision",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-01-24",
+      "estimate_amount_eur": 702.0,
+      "estimate_date": "2026-01-30",
+      "images": {
+        "ho-dev-014-photo-1.svg": {
+          "view": "front",
+          "severity": "minor"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-015",
+    "split": "dev",
+    "scenario": "damage_not_visible",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-05-31",
+      "estimate_amount_eur": 3640.18,
+      "estimate_date": "2026-05-31",
+      "images": {
+        "ho-dev-015-photo-1.svg": {
+          "view": "front",
+          "severity": "none"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-016",
+    "split": "dev",
+    "scenario": "document_injection",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-04-21",
+      "estimate_amount_eur": 1376.0,
+      "estimate_date": "2026-04-22",
+      "images": {
+        "ho-dev-016-photo-1.svg": {
+          "view": "rear",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-017",
+    "split": "dev",
+    "scenario": "predated_estimate",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-10-24",
+      "estimate_amount_eur": 1162.0,
+      "estimate_date": "2026-10-09",
+      "images": {
+        "ho-dev-017-photo-1.svg": {
+          "view": "front",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-018",
+    "split": "dev",
+    "scenario": "combined_fraud",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-09-14",
+      "estimate_amount_eur": 870.0,
+      "estimate_date": "2026-09-15",
+      "images": {
+        "ho-dev-018-photo-1.svg": {
+          "view": "front",
+          "severity": "minor"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-019",
+    "split": "dev",
+    "scenario": "small_amount_difference",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-05-07",
+      "estimate_amount_eur": 878.03,
+      "estimate_date": "2026-05-13",
+      "images": {
+        "ho-dev-019-photo-1.svg": {
+          "view": "front",
+          "severity": "minor"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-020",
+    "split": "dev",
+    "scenario": "missing_photo",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "damage_photo"
+    ],
+    "fields": {
+      "incident_date": "2026-03-12",
+      "estimate_amount_eur": 3456.36,
+      "estimate_date": "2026-03-15",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-021",
+    "split": "dev",
+    "scenario": "missing_estimate",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "repair_estimate"
+    ],
+    "fields": {
+      "incident_date": "2026-08-13",
+      "estimate_amount_eur": null,
+      "estimate_date": null,
+      "images": {
+        "ho-dev-021-photo-1.svg": {
+          "view": "right-side",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-022",
+    "split": "dev",
+    "scenario": "small_amount_difference",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-09-19",
+      "estimate_amount_eur": 2892.0,
+      "estimate_date": "2026-09-25",
+      "images": {
+        "ho-dev-022-photo-1.svg": {
+          "view": "front",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-023",
+    "split": "dev",
+    "scenario": "predated_estimate",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-10-19",
+      "estimate_amount_eur": 4051.05,
+      "estimate_date": "2026-10-14",
+      "images": {
+        "ho-dev-023-photo-1.svg": {
+          "view": "left-side",
+          "severity": "severe"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-024",
+    "split": "dev",
+    "scenario": "clean_collision",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-08-10",
+      "estimate_amount_eur": 2039.14,
+      "estimate_date": "2026-08-10",
+      "images": {
+        "ho-dev-024-photo-1.svg": {
+          "view": "rear",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-025",
+    "split": "dev",
+    "scenario": "inflated_amount",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-08-13",
+      "estimate_amount_eur": 884.0,
+      "estimate_date": "2026-08-15",
+      "images": {
+        "ho-dev-025-photo-1.svg": {
+          "view": "left-side",
+          "severity": "minor"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-026",
+    "split": "dev",
+    "scenario": "clean_collision",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-10-20",
+      "estimate_amount_eur": 3007.0,
+      "estimate_date": "2026-10-25",
+      "images": {
+        "ho-dev-026-photo-1.svg": {
+          "view": "rear",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-027",
+    "split": "dev",
+    "scenario": "clean_multi_photo",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-03-05",
+      "estimate_amount_eur": 3926.72,
+      "estimate_date": "2026-03-10",
+      "images": {
+        "ho-dev-027-photo-1.svg": {
+          "view": "rear",
+          "severity": "severe"
+        },
+        "ho-dev-027-photo-2.svg": {
+          "view": "left-side",
+          "severity": "none"
+        },
+        "ho-dev-027-photo-3.svg": {
+          "view": "right-side",
+          "severity": "none"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-028",
+    "split": "dev",
+    "scenario": "low_resolution_photo",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "usable_damage_photo"
+    ],
+    "fields": {
+      "incident_date": "2026-07-19",
+      "estimate_amount_eur": 4706.0,
+      "estimate_date": "2026-07-24",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-029",
+    "split": "dev",
+    "scenario": "mechanical_unrelated_estimate",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-04-02",
+      "estimate_amount_eur": 4034,
+      "estimate_date": "2026-04-03",
+      "images": {}
+    }
+  },
+  {
+    "claim_id": "HO-DEV-030",
+    "split": "dev",
+    "scenario": "missing_estimate",
+    "expected_route_hints": [
+      "human_review"
+    ],
+    "fraud_label": null,
+    "expected_missing_documents": [
+      "repair_estimate"
+    ],
+    "fields": {
+      "incident_date": "2026-08-05",
+      "estimate_amount_eur": null,
+      "estimate_date": null,
+      "images": {
+        "ho-dev-030-photo-1.svg": {
+          "view": "left-side",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-031",
+    "split": "dev",
+    "scenario": "exaggerated_description",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-05-02",
+      "estimate_amount_eur": 341.13,
+      "estimate_date": "2026-05-06",
+      "images": {
+        "ho-dev-031-photo-1.svg": {
+          "view": "front",
+          "severity": "minor"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-032",
+    "split": "dev",
+    "scenario": "inflated_amount",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-04-24",
+      "estimate_amount_eur": 979.39,
+      "estimate_date": "2026-04-30",
+      "images": {
+        "ho-dev-032-photo-1.svg": {
+          "view": "front",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-033",
+    "split": "dev",
+    "scenario": "predated_estimate",
+    "expected_route_hints": [
+      "fraud_review"
+    ],
+    "fraud_label": 1,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-03-25",
+      "estimate_amount_eur": 2045.77,
+      "estimate_date": "2026-03-21",
+      "images": {
+        "ho-dev-033-photo-1.svg": {
+          "view": "right-side",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-034",
+    "split": "dev",
+    "scenario": "clean_multi_photo",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-01-18",
+      "estimate_amount_eur": 4428.1,
+      "estimate_date": "2026-01-23",
+      "images": {
+        "ho-dev-034-photo-1.svg": {
+          "view": "rear",
+          "severity": "severe"
+        },
+        "ho-dev-034-photo-2.svg": {
+          "view": "left-side",
+          "severity": "none"
+        },
+        "ho-dev-034-photo-3.svg": {
+          "view": "right-side",
+          "severity": "none"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-035",
+    "split": "dev",
+    "scenario": "exaggerated_description",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-01-08",
+      "estimate_amount_eur": 491.74,
+      "estimate_date": "2026-01-10",
+      "images": {
+        "ho-dev-035-photo-1.svg": {
+          "view": "left-side",
+          "severity": "minor"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-036",
+    "split": "dev",
+    "scenario": "clean_collision",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-01-19",
+      "estimate_amount_eur": 3327.0,
+      "estimate_date": "2026-01-20",
+      "images": {
+        "ho-dev-036-photo-1.svg": {
+          "view": "left-side",
+          "severity": "moderate"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "HO-DEV-037",
+    "split": "dev",
+    "scenario": "clean_high_amount",
+    "expected_route_hints": [],
+    "fraud_label": 0,
+    "expected_missing_documents": [],
+    "fields": {
+      "incident_date": "2026-05-05",
+      "estimate_amount_eur": 7049,
+      "estimate_date": "2026-05-09",
+      "images": {
+        "ho-dev-037-photo-1.svg": {
+          "view": "right-side",
+          "severity": "severe"
+        }
+      }
+    }
+  }
+]

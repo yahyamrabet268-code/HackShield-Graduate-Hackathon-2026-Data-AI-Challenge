@@ -1,0 +1,194 @@
+{
+  "claim_id": "CLM-SYN-002",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "claim": "The declared incident date is 2026-11-20.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/date",
+      "attributes": {
+        "incident_date": "2026-11-20"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "claim": "The declared incident type is collision.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/type",
+      "attributes": {
+        "incident_type": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "claim": "The customer describes the incident as: \"Front impact at low speed.\"",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/description",
+      "attributes": {
+        "description": "Front impact at low speed."
+      }
+    },
+    {
+      "evidence_id": "ev-form-estimated-amount",
+      "source_type": "form",
+      "claim": "The customer declares an estimated amount of 4200 EUR.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/estimated_amount_eur",
+      "attributes": {
+        "amount_eur": 4200.0
+      }
+    },
+    {
+      "evidence_id": "ev-form-policy-id",
+      "source_type": "form",
+      "claim": "The claim refers to policy POL-SYN-AUTO-002.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/policy_id",
+      "attributes": {
+        "policy_id": "POL-SYN-AUTO-002"
+      }
+    },
+    {
+      "evidence_id": "ev-form-attachments",
+      "source_type": "form",
+      "claim": "The claim contains 1 usable attachment(s).",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/attachments",
+      "attributes": {
+        "files": [
+          {
+            "file": "damage-front-bumper.svg",
+            "kind": "image",
+            "role": "damage_photo",
+            "sha256": "474c3c984703798205b19d533a532ead61afa0fde90762547bf572d9c10ea06d"
+          }
+        ],
+        "damage_photos": 1,
+        "repair_estimates": 0
+      }
+    },
+    {
+      "evidence_id": "ev-image-front-bumper-clear",
+      "source_type": "image",
+      "claim": "The image damage-front-bumper.svg shows no notable damage on: Pare-chocs avant.",
+      "confidence": 0.88,
+      "source_ref": "damage-front-bumper.svg#pare-chocs-avant",
+      "attributes": {
+        "view": "front",
+        "zone": "Pare-chocs avant",
+        "severity": "none",
+        "damage_detected": false,
+        "damage_area_ratio": 0.0,
+        "usable": true,
+        "method": "svg-vector-analysis",
+        "synthetic": true
+      }
+    },
+    {
+      "evidence_id": "ev-form-missing-repair-estimate",
+      "source_type": "form",
+      "claim": "No repair estimate was provided.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/attachments",
+      "attributes": {
+        "missing": "repair_estimate"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.19,
+    "level": "unknown",
+    "signals": [
+      "The customer describes damage on front, but the photo of that area shows no notable damage. (+0.15) [ev-form-description, ev-image-front-bumper-clear]"
+    ],
+    "details": [
+      {
+        "code": "declared_damage_not_visible",
+        "weight": 0.15,
+        "description": "The customer describes damage on front, but the photo of that area shows no notable damage.",
+        "evidence_ids": [
+          "ev-form-description",
+          "ev-image-front-bumper-clear"
+        ]
+      }
+    ],
+    "method": "rule-based noisy-OR",
+    "base_risk": 0.05,
+    "review_threshold": 0.6,
+    "disclaimer": "A fraud-risk score is not proof of fraud (clause C-04)."
+  },
+  "consistency": {
+    "status": "ambiguous",
+    "issues": [
+      "No repair estimate was provided. [ev-form-missing-repair-estimate]",
+      "The customer describes damage on front, but the photo of that area shows no notable damage. [ev-form-description, ev-image-front-bumper-clear]"
+    ],
+    "details": [
+      {
+        "code": "missing_repair_estimate",
+        "severity": "medium",
+        "message": "No repair estimate was provided.",
+        "evidence_ids": [
+          "ev-form-missing-repair-estimate"
+        ]
+      },
+      {
+        "code": "declared_damage_not_visible",
+        "severity": "medium",
+        "message": "The customer describes damage on front, but the photo of that area shows no notable damage.",
+        "evidence_ids": [
+          "ev-form-description",
+          "ev-image-front-bumper-clear"
+        ]
+      }
+    ]
+  },
+  "processing": {
+    "status": "complete",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident_type": "collision",
+    "errors": [],
+    "missing_documents": [
+      "repair_estimate"
+    ],
+    "review_flags": [
+      {
+        "code": "missing_repair_estimate",
+        "route_hint": "human_review",
+        "reason": "No repair estimate was provided. Missing evidence does not prove fraud; a person must review the claim.",
+        "evidence_ids": [
+          "ev-form-missing-repair-estimate"
+        ],
+        "clause_hint": "C-03"
+      }
+    ],
+    "agents": {
+      "intake": {
+        "status": "ok",
+        "ms": 19.86,
+        "runs": 1
+      },
+      "form": {
+        "status": "ok",
+        "ms": 0.02,
+        "runs": 1
+      },
+      "image": {
+        "status": "ok",
+        "ms": 2.1,
+        "runs": 1
+      },
+      "checks": {
+        "status": "ok",
+        "ms": 0.08,
+        "runs": 1
+      }
+    },
+    "latency_ms": 23.99,
+    "raw_files_needed_downstream": false
+  }
+}

@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-576
+Vehicule: modele fictif VC-02
+Zone: portiere avant gauche, aile avant gauche
+Montant HT: 1600.67 EUR
+TVA (20%): 320.13 EUR
+Montant total TTC: 1920.81 EUR
+Date du devis: 2026-03-07

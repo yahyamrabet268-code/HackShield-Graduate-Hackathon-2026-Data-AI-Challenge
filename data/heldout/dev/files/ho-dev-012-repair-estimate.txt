@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-9008
+Vehicle: fictional model VC-03
+Damaged parts: calandre, phare avant
+Subtotal: EUR 1,846.09
+VAT: EUR 369.22
+Total amount (incl. VAT): EUR 2,215.31
+Estimate date: 2026-04-22

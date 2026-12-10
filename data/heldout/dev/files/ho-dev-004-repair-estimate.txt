@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-651
+Vehicule: modele fictif VC-02
+Zone: engine, timing belt
+Montant HT: 3 349,17 EUR
+TVA (20%): 669,83 EUR
+Montant total TTC: 4 019,00 EUR
+Date du devis: 21 septembre 2026

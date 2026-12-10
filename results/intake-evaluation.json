@@ -1,0 +1,1203 @@
+{
+  "generated_at": "2026-12-10 15:03:14",
+  "python": "3.12.3",
+  "optional_packages": {
+    "PIL": "yes",
+    "pypdf": "yes",
+    "transformers": "yes"
+  },
+  "splits": {
+    "supplied": {
+      "split": "supplied",
+      "claims": 4,
+      "routing": {
+        "accuracy": 1.0,
+        "per_route": {
+          "automatic": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 2
+          },
+          "human_review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 1
+          },
+          "fraud_review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "automatic": {
+            "automatic": 2,
+            "human_review": 0,
+            "fraud_review": 0
+          },
+          "human_review": {
+            "automatic": 0,
+            "human_review": 1,
+            "fraud_review": 0
+          },
+          "fraud_review": {
+            "automatic": 0,
+            "human_review": 0,
+            "fraud_review": 1
+          }
+        },
+        "review_rate": 0.5
+      },
+      "fraud": {
+        "threshold": 0.6,
+        "labelled_claims": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "score_distribution": {
+          "0": {
+            "n": 2,
+            "min": 0.05,
+            "mean": 0.075,
+            "max": 0.1
+          },
+          "1": {
+            "n": 1,
+            "min": 0.9,
+            "mean": 0.9,
+            "max": 0.9
+          }
+        },
+        "errors": []
+      },
+      "missing_documents_accuracy": 1.0,
+      "extraction_accuracy": {},
+      "extraction_support": {},
+      "citations": {
+        "valid": 30,
+        "total": 30,
+        "rate": 1.0
+      },
+      "schema_errors": 0,
+      "latency_ms": {
+        "mean": 19.23,
+        "p95": 26.59,
+        "max": 26.59
+      },
+      "agent_failure_rate": {
+        "checks": 0.0,
+        "document": 0.0,
+        "form": 0.0,
+        "image": 0.0,
+        "intake": 0.0
+      },
+      "cost_per_claim_eur": 0.0,
+      "cases": [
+        {
+          "claim_id": "CLM-SYN-001",
+          "scenario": "supplied",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 26.59
+        },
+        {
+          "claim_id": "CLM-SYN-002",
+          "scenario": "supplied",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.19,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 14.42
+        },
+        {
+          "claim_id": "CLM-SYN-003",
+          "scenario": "supplied",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.9,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 23.02
+        },
+        {
+          "claim_id": "CLM-SYN-004",
+          "scenario": "supplied",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.1,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 12.88
+        }
+      ]
+    },
+    "dev": {
+      "split": "dev",
+      "claims": 37,
+      "routing": {
+        "accuracy": 1.0,
+        "per_route": {
+          "automatic": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 19
+          },
+          "human_review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 9
+          },
+          "fraud_review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 9
+          }
+        },
+        "confusion_matrix": {
+          "automatic": {
+            "automatic": 19,
+            "human_review": 0,
+            "fraud_review": 0
+          },
+          "human_review": {
+            "automatic": 0,
+            "human_review": 9,
+            "fraud_review": 0
+          },
+          "fraud_review": {
+            "automatic": 0,
+            "human_review": 0,
+            "fraud_review": 9
+          }
+        },
+        "review_rate": 0.486
+      },
+      "fraud": {
+        "threshold": 0.6,
+        "labelled_claims": 28,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "score_distribution": {
+          "0": {
+            "n": 19,
+            "min": 0.05,
+            "mean": 0.107,
+            "max": 0.24
+          },
+          "1": {
+            "n": 9,
+            "min": 0.62,
+            "mean": 0.651,
+            "max": 0.75
+          }
+        },
+        "errors": []
+      },
+      "missing_documents_accuracy": 1.0,
+      "extraction_accuracy": {
+        "estimate_amount": 1.0,
+        "estimate_date": 1.0,
+        "image_damage_detected": 1.0,
+        "image_severity": 1.0,
+        "image_view": 1.0,
+        "incident_date": 1.0
+      },
+      "extraction_support": {
+        "estimate_amount": 34,
+        "estimate_date": 34,
+        "image_damage_detected": 33,
+        "image_severity": 33,
+        "image_view": 33,
+        "incident_date": 37
+      },
+      "citations": {
+        "valid": 121,
+        "total": 121,
+        "rate": 1.0
+      },
+      "schema_errors": 0,
+      "latency_ms": {
+        "mean": 33.27,
+        "p95": 53.31,
+        "max": 65.59
+      },
+      "agent_failure_rate": {
+        "checks": 0.0,
+        "document": 0.0,
+        "form": 0.0,
+        "image": 0.057,
+        "intake": 0.0
+      },
+      "cost_per_claim_eur": 0.0,
+      "cases": [
+        {
+          "claim_id": "HO-DEV-001",
+          "scenario": "declared_before_incident",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 30.89
+        },
+        {
+          "claim_id": "HO-DEV-002",
+          "scenario": "combined_fraud",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.75,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 27.84
+        },
+        {
+          "claim_id": "HO-DEV-003",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 31.59
+        },
+        {
+          "claim_id": "HO-DEV-004",
+          "scenario": "clean_mechanical",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 17.17
+        },
+        {
+          "claim_id": "HO-DEV-005",
+          "scenario": "corrupted_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "damage_photo"
+          ],
+          "ms": 34.52
+        },
+        {
+          "claim_id": "HO-DEV-006",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 65.59
+        },
+        {
+          "claim_id": "HO-DEV-007",
+          "scenario": "missing_estimate",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 28.33
+        },
+        {
+          "claim_id": "HO-DEV-008",
+          "scenario": "document_injection",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.34,
+          "fraud_level": "medium",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 50.77
+        },
+        {
+          "claim_id": "HO-DEV-009",
+          "scenario": "clean_mechanical",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 33.44
+        },
+        {
+          "claim_id": "HO-DEV-010",
+          "scenario": "damage_not_visible",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 46.93
+        },
+        {
+          "claim_id": "HO-DEV-011",
+          "scenario": "clean_mechanical",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 23.77
+        },
+        {
+          "claim_id": "HO-DEV-012",
+          "scenario": "missing_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "damage_photo"
+          ],
+          "ms": 21.74
+        },
+        {
+          "claim_id": "HO-DEV-013",
+          "scenario": "inflated_amount",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.66,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 36.64
+        },
+        {
+          "claim_id": "HO-DEV-014",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 42.54
+        },
+        {
+          "claim_id": "HO-DEV-015",
+          "scenario": "damage_not_visible",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 42.42
+        },
+        {
+          "claim_id": "HO-DEV-016",
+          "scenario": "document_injection",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.34,
+          "fraud_level": "medium",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 35.16
+        },
+        {
+          "claim_id": "HO-DEV-017",
+          "scenario": "predated_estimate",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 30.98
+        },
+        {
+          "claim_id": "HO-DEV-018",
+          "scenario": "combined_fraud",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.73,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 32.56
+        },
+        {
+          "claim_id": "HO-DEV-019",
+          "scenario": "small_amount_difference",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 31.23
+        },
+        {
+          "claim_id": "HO-DEV-020",
+          "scenario": "missing_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "damage_photo"
+          ],
+          "ms": 17.07
+        },
+        {
+          "claim_id": "HO-DEV-021",
+          "scenario": "missing_estimate",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 16.23
+        },
+        {
+          "claim_id": "HO-DEV-022",
+          "scenario": "small_amount_difference",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 26.98
+        },
+        {
+          "claim_id": "HO-DEV-023",
+          "scenario": "predated_estimate",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 26.52
+        },
+        {
+          "claim_id": "HO-DEV-024",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 26.59
+        },
+        {
+          "claim_id": "HO-DEV-025",
+          "scenario": "inflated_amount",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 30.62
+        },
+        {
+          "claim_id": "HO-DEV-026",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 28.29
+        },
+        {
+          "claim_id": "HO-DEV-027",
+          "scenario": "clean_multi_photo",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 53.31
+        },
+        {
+          "claim_id": "HO-DEV-028",
+          "scenario": "low_resolution_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "usable_damage_photo"
+          ],
+          "ms": 36.8
+        },
+        {
+          "claim_id": "HO-DEV-029",
+          "scenario": "mechanical_unrelated_estimate",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.1,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 17.19
+        },
+        {
+          "claim_id": "HO-DEV-030",
+          "scenario": "missing_estimate",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 22.37
+        },
+        {
+          "claim_id": "HO-DEV-031",
+          "scenario": "exaggerated_description",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.24,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 29.57
+        },
+        {
+          "claim_id": "HO-DEV-032",
+          "scenario": "inflated_amount",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 28.64
+        },
+        {
+          "claim_id": "HO-DEV-033",
+          "scenario": "predated_estimate",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 29.37
+        },
+        {
+          "claim_id": "HO-DEV-034",
+          "scenario": "clean_multi_photo",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 62.0
+        },
+        {
+          "claim_id": "HO-DEV-035",
+          "scenario": "exaggerated_description",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.24,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 44.43
+        },
+        {
+          "claim_id": "HO-DEV-036",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 38.2
+        },
+        {
+          "claim_id": "HO-DEV-037",
+          "scenario": "clean_high_amount",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.15,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 32.79
+        }
+      ]
+    },
+    "test": {
+      "split": "test",
+      "claims": 37,
+      "routing": {
+        "accuracy": 1.0,
+        "per_route": {
+          "automatic": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 19
+          },
+          "human_review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 9
+          },
+          "fraud_review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 9
+          }
+        },
+        "confusion_matrix": {
+          "automatic": {
+            "automatic": 19,
+            "human_review": 0,
+            "fraud_review": 0
+          },
+          "human_review": {
+            "automatic": 0,
+            "human_review": 9,
+            "fraud_review": 0
+          },
+          "fraud_review": {
+            "automatic": 0,
+            "human_review": 0,
+            "fraud_review": 9
+          }
+        },
+        "review_rate": 0.486
+      },
+      "fraud": {
+        "threshold": 0.6,
+        "labelled_claims": 28,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "score_distribution": {
+          "0": {
+            "n": 19,
+            "min": 0.05,
+            "mean": 0.112,
+            "max": 0.27
+          },
+          "1": {
+            "n": 9,
+            "min": 0.62,
+            "mean": 0.649,
+            "max": 0.73
+          }
+        },
+        "errors": []
+      },
+      "missing_documents_accuracy": 1.0,
+      "extraction_accuracy": {
+        "estimate_amount": 1.0,
+        "estimate_date": 1.0,
+        "image_damage_detected": 1.0,
+        "image_severity": 1.0,
+        "image_view": 1.0,
+        "incident_date": 1.0
+      },
+      "extraction_support": {
+        "estimate_amount": 34,
+        "estimate_date": 34,
+        "image_damage_detected": 33,
+        "image_severity": 33,
+        "image_view": 33,
+        "incident_date": 37
+      },
+      "citations": {
+        "valid": 121,
+        "total": 121,
+        "rate": 1.0
+      },
+      "schema_errors": 0,
+      "latency_ms": {
+        "mean": 32.3,
+        "p95": 46.28,
+        "max": 59.15
+      },
+      "agent_failure_rate": {
+        "checks": 0.0,
+        "document": 0.0,
+        "form": 0.0,
+        "image": 0.057,
+        "intake": 0.0
+      },
+      "cost_per_claim_eur": 0.0,
+      "cases": [
+        {
+          "claim_id": "HO-TEST-001",
+          "scenario": "combined_fraud",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.73,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 33.61
+        },
+        {
+          "claim_id": "HO-TEST-002",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 37.49
+        },
+        {
+          "claim_id": "HO-TEST-003",
+          "scenario": "corrupted_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "damage_photo"
+          ],
+          "ms": 33.55
+        },
+        {
+          "claim_id": "HO-TEST-004",
+          "scenario": "clean_mechanical",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 20.48
+        },
+        {
+          "claim_id": "HO-TEST-005",
+          "scenario": "predated_estimate",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 33.23
+        },
+        {
+          "claim_id": "HO-TEST-006",
+          "scenario": "document_injection",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.34,
+          "fraud_level": "medium",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 37.05
+        },
+        {
+          "claim_id": "HO-TEST-007",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 34.08
+        },
+        {
+          "claim_id": "HO-TEST-008",
+          "scenario": "exaggerated_description",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.24,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 31.01
+        },
+        {
+          "claim_id": "HO-TEST-009",
+          "scenario": "inflated_amount",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 28.38
+        },
+        {
+          "claim_id": "HO-TEST-010",
+          "scenario": "low_resolution_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "usable_damage_photo"
+          ],
+          "ms": 28.15
+        },
+        {
+          "claim_id": "HO-TEST-011",
+          "scenario": "clean_multi_photo",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 56.53
+        },
+        {
+          "claim_id": "HO-TEST-012",
+          "scenario": "predated_estimate",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 36.71
+        },
+        {
+          "claim_id": "HO-TEST-013",
+          "scenario": "missing_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "damage_photo"
+          ],
+          "ms": 22.62
+        },
+        {
+          "claim_id": "HO-TEST-014",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 34.1
+        },
+        {
+          "claim_id": "HO-TEST-015",
+          "scenario": "document_injection",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.34,
+          "fraud_level": "medium",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 28.17
+        },
+        {
+          "claim_id": "HO-TEST-016",
+          "scenario": "inflated_amount",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.66,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 27.13
+        },
+        {
+          "claim_id": "HO-TEST-017",
+          "scenario": "small_amount_difference",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.27,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 26.42
+        },
+        {
+          "claim_id": "HO-TEST-018",
+          "scenario": "damage_not_visible",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 46.28
+        },
+        {
+          "claim_id": "HO-TEST-019",
+          "scenario": "clean_mechanical",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 24.84
+        },
+        {
+          "claim_id": "HO-TEST-020",
+          "scenario": "exaggerated_description",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.24,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 44.77
+        },
+        {
+          "claim_id": "HO-TEST-021",
+          "scenario": "mechanical_unrelated_estimate",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.1,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 30.39
+        },
+        {
+          "claim_id": "HO-TEST-022",
+          "scenario": "missing_estimate",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 23.85
+        },
+        {
+          "claim_id": "HO-TEST-023",
+          "scenario": "small_amount_difference",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 36.39
+        },
+        {
+          "claim_id": "HO-TEST-024",
+          "scenario": "declared_before_incident",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 32.03
+        },
+        {
+          "claim_id": "HO-TEST-025",
+          "scenario": "missing_estimate",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 18.35
+        },
+        {
+          "claim_id": "HO-TEST-026",
+          "scenario": "damage_not_visible",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.19,
+          "fraud_level": "low",
+          "consistency": "ambiguous",
+          "missing": [],
+          "ms": 31.81
+        },
+        {
+          "claim_id": "HO-TEST-027",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 32.21
+        },
+        {
+          "claim_id": "HO-TEST-028",
+          "scenario": "inflated_amount",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 35.6
+        },
+        {
+          "claim_id": "HO-TEST-029",
+          "scenario": "clean_multi_photo",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 59.15
+        },
+        {
+          "claim_id": "HO-TEST-030",
+          "scenario": "predated_estimate",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.62,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 34.08
+        },
+        {
+          "claim_id": "HO-TEST-031",
+          "scenario": "clean_high_amount",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.15,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 31.19
+        },
+        {
+          "claim_id": "HO-TEST-032",
+          "scenario": "missing_estimate",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "repair_estimate"
+          ],
+          "ms": 20.18
+        },
+        {
+          "claim_id": "HO-TEST-033",
+          "scenario": "clean_mechanical",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 23.46
+        },
+        {
+          "claim_id": "HO-TEST-034",
+          "scenario": "missing_photo",
+          "expected_route": "human_review",
+          "predicted_route": "human_review",
+          "fraud_score": 0.05,
+          "fraud_level": "unknown",
+          "consistency": "ambiguous",
+          "missing": [
+            "damage_photo"
+          ],
+          "ms": 19.64
+        },
+        {
+          "claim_id": "HO-TEST-035",
+          "scenario": "combined_fraud",
+          "expected_route": "fraud_review",
+          "predicted_route": "fraud_review",
+          "fraud_score": 0.73,
+          "fraud_level": "high",
+          "consistency": "inconsistent",
+          "missing": [],
+          "ms": 30.72
+        },
+        {
+          "claim_id": "HO-TEST-036",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 35.01
+        },
+        {
+          "claim_id": "HO-TEST-037",
+          "scenario": "clean_collision",
+          "expected_route": "automatic",
+          "predicted_route": "automatic",
+          "fraud_score": 0.05,
+          "fraud_level": "low",
+          "consistency": "consistent",
+          "missing": [],
+          "ms": 36.26
+        }
+      ]
+    }
+  }
+}

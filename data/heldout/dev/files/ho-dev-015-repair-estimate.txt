@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-424
+Vehicule: modele fictif VC-02
+Zone: front bumper, hood
+Montant HT: 3 033,48 EUR
+TVA (20%): 606,70 EUR
+Montant total TTC: 3 640,18 EUR
+Date du devis: 31 mai 2026

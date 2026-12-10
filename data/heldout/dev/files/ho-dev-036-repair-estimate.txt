@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-7384
+Vehicle: fictional model VC-03
+Damaged parts: portiere avant gauche, aile avant gauche
+Subtotal: EUR 2,772.50
+VAT: EUR 554.50
+Total amount (incl. VAT): EUR 3,327.00
+Estimate date: January 20, 2026

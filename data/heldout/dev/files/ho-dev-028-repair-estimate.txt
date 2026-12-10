@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-516
+Vehicule: modele fictif VC-02
+Zone: rear bumper, tailgate
+Montant HT: 3 921,67 EUR
+TVA (20%): 784,33 EUR
+Montant total TTC: 4 706,00 EUR
+Date du devis: 24 juillet 2026

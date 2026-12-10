@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-264
+Vehicule: modele fictif VC-02
+Zone: pare-chocs arriere, hayon
+Montant HT: 375,00 EUR
+TVA (20%): 75,00 EUR
+Montant total TTC: 450,00 EUR
+Date du devis: 2026-05-06

@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-3823
+Vehicle: fictional model VC-03
+Damaged parts: front bumper, hood
+Subtotal: EUR 284.28
+VAT: EUR 56.85
+Total amount (incl. VAT): EUR 341.13
+Estimate date: May 6, 2026

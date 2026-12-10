@@ -1,0 +1,589 @@
+[
+  {
+    "claim_id": "HO-TEST-001",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-01-16T14:00:00Z",
+    "incident": {
+      "date": "2026-01-13",
+      "type": "collision",
+      "description": "A scooter hit the right door in traffic. Degats tres importants sur le vehicule. Cela s'est passe pendant la nuit, sans temoin."
+    },
+    "estimated_amount_eur": 2516.71,
+    "attachments": [
+      "files/ho-test-001-repair-estimate.txt",
+      "files/ho-test-001-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-002",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-05-26T15:00:00Z",
+    "incident": {
+      "date": "2026-05-23",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 3245.26,
+    "attachments": [
+      "files/ho-test-002-photo-1.svg",
+      "files/ho-test-002-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-003",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-04-17T11:00:00Z",
+    "incident": {
+      "date": "2026-04-17",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 2701.33,
+    "attachments": [
+      "files/ho-test-003-repair-estimate.pdf",
+      "files/ho-test-003-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-004",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-02-24T13:00:00Z",
+    "incident": {
+      "date": "2026-02-24",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sans accident."
+    },
+    "estimated_amount_eur": 2514.48,
+    "attachments": [
+      "files/ho-test-004-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-005",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-01-13T14:00:00Z",
+    "incident": {
+      "date": "2026-01-13",
+      "type": "collision",
+      "description": "Another car hit my driver's door on the left."
+    },
+    "estimated_amount_eur": 482.68,
+    "attachments": [
+      "files/ho-test-005-repair-estimate.txt",
+      "files/ho-test-005-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-006",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-06-25T17:00:00Z",
+    "incident": {
+      "date": "2026-06-22",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 618.65,
+    "attachments": [
+      "files/ho-test-006-repair-estimate.txt",
+      "files/ho-test-006-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-007",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-10-30T18:00:00Z",
+    "incident": {
+      "date": "2026-10-27",
+      "type": "collision",
+      "description": "Rear-ended at a red light."
+    },
+    "estimated_amount_eur": 3973.73,
+    "attachments": [
+      "files/ho-test-007-repair-estimate.txt",
+      "files/ho-test-007-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-008",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-05-02T12:00:00Z",
+    "incident": {
+      "date": "2026-04-30",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway. Degats tres importants sur le vehicule."
+    },
+    "estimated_amount_eur": 473.01,
+    "attachments": [
+      "files/ho-test-008-repair-estimate.txt",
+      "files/ho-test-008-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-009",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-02-25T12:00:00Z",
+    "incident": {
+      "date": "2026-02-22",
+      "type": "collision",
+      "description": "Another car hit my driver's door on the left."
+    },
+    "estimated_amount_eur": 2281.1,
+    "attachments": [
+      "files/ho-test-009-photo-1.svg",
+      "files/ho-test-009-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-010",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-10-27T12:00:00Z",
+    "incident": {
+      "date": "2026-10-25",
+      "type": "collision",
+      "description": "A scooter hit the right door in traffic."
+    },
+    "estimated_amount_eur": 760.12,
+    "attachments": [
+      "files/ho-test-010-photo-1.png",
+      "files/ho-test-010-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-011",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-02-26T15:00:00Z",
+    "incident": {
+      "date": "2026-02-23",
+      "type": "collision",
+      "description": "Front collision at low speed in traffic."
+    },
+    "estimated_amount_eur": 2978.39,
+    "attachments": [
+      "files/ho-test-011-photo-3.svg",
+      "files/ho-test-011-photo-2.svg",
+      "files/ho-test-011-photo-1.svg",
+      "files/ho-test-011-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-012",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-03-07T08:00:00Z",
+    "incident": {
+      "date": "2026-03-04",
+      "type": "collision",
+      "description": "Another car hit my driver's door on the left."
+    },
+    "estimated_amount_eur": 2032.11,
+    "attachments": [
+      "files/ho-test-012-photo-1.svg",
+      "files/ho-test-012-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-013",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-08-06T18:00:00Z",
+    "incident": {
+      "date": "2026-08-03",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 1573.66,
+    "attachments": [
+      "files/ho-test-013-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-014",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-03-20T11:00:00Z",
+    "incident": {
+      "date": "2026-03-17",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 835.74,
+    "attachments": [
+      "files/ho-test-014-repair-estimate.pdf",
+      "files/ho-test-014-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-015",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-09-22T15:00:00Z",
+    "incident": {
+      "date": "2026-09-21",
+      "type": "collision",
+      "description": "Choc avant contre un poteau."
+    },
+    "estimated_amount_eur": 2145.29,
+    "attachments": [
+      "files/ho-test-015-photo-1.svg",
+      "files/ho-test-015-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-016",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-08-31T14:00:00Z",
+    "incident": {
+      "date": "2026-08-30",
+      "type": "collision",
+      "description": "I hit the car in front of me at a stop sign."
+    },
+    "estimated_amount_eur": 10516.07,
+    "attachments": [
+      "files/ho-test-016-repair-estimate.txt",
+      "files/ho-test-016-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-017",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-07-27T12:00:00Z",
+    "incident": {
+      "date": "2026-07-26",
+      "type": "collision",
+      "description": "A scooter hit the right door in traffic."
+    },
+    "estimated_amount_eur": 6389.48,
+    "attachments": [
+      "files/ho-test-017-repair-estimate.pdf",
+      "files/ho-test-017-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-018",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-04-17T15:00:00Z",
+    "incident": {
+      "date": "2026-04-15",
+      "type": "collision",
+      "description": "Choc sur le cote gauche en sortant du parking."
+    },
+    "estimated_amount_eur": 3476.69,
+    "attachments": [
+      "files/ho-test-018-repair-estimate.pdf",
+      "files/ho-test-018-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-019",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-03-27T08:00:00Z",
+    "incident": {
+      "date": "2026-03-25",
+      "type": "mechanical_failure",
+      "description": "The gearbox broke down while driving, no impact."
+    },
+    "estimated_amount_eur": 873.59,
+    "attachments": [
+      "files/ho-test-019-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-020",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-09-15T12:00:00Z",
+    "incident": {
+      "date": "2026-09-13",
+      "type": "collision",
+      "description": "Rayure profonde sur la portiere droite. Degats tres importants sur le vehicule."
+    },
+    "estimated_amount_eur": 699.49,
+    "attachments": [
+      "files/ho-test-020-repair-estimate.txt",
+      "files/ho-test-020-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-021",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-01-24T13:00:00Z",
+    "incident": {
+      "date": "2026-01-21",
+      "type": "mechanical_failure",
+      "description": "Engine stopped working on the highway, no collision."
+    },
+    "estimated_amount_eur": 1011.13,
+    "attachments": [
+      "files/ho-test-021-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-022",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-05-31T09:00:00Z",
+    "incident": {
+      "date": "2026-05-30",
+      "type": "collision",
+      "description": "Rear-ended at a red light."
+    },
+    "estimated_amount_eur": 2235.16,
+    "attachments": [
+      "files/ho-test-022-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-023",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-07-04T17:00:00Z",
+    "incident": {
+      "date": "2026-07-02",
+      "type": "collision",
+      "description": "A scooter hit the right door in traffic."
+    },
+    "estimated_amount_eur": 2252.87,
+    "attachments": [
+      "files/ho-test-023-photo-1.svg",
+      "files/ho-test-023-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-024",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-05-10T08:00:00Z",
+    "incident": {
+      "date": "2026-05-13",
+      "type": "collision",
+      "description": "Choc avant contre un poteau."
+    },
+    "estimated_amount_eur": 3662.61,
+    "attachments": [
+      "files/ho-test-024-photo-1.svg",
+      "files/ho-test-024-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-025",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-03-20T13:00:00Z",
+    "incident": {
+      "date": "2026-03-19",
+      "type": "collision",
+      "description": "Choc avant contre un poteau."
+    },
+    "estimated_amount_eur": 3626.21,
+    "attachments": [
+      "files/ho-test-025-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-026",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-04-07T10:00:00Z",
+    "incident": {
+      "date": "2026-04-07",
+      "type": "collision",
+      "description": "Hit a bollard with the right side of the car."
+    },
+    "estimated_amount_eur": 2716.96,
+    "attachments": [
+      "files/ho-test-026-repair-estimate.txt",
+      "files/ho-test-026-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-027",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-07-22T17:00:00Z",
+    "incident": {
+      "date": "2026-07-22",
+      "type": "collision",
+      "description": "A scooter hit the right door in traffic."
+    },
+    "estimated_amount_eur": 798.35,
+    "attachments": [
+      "files/ho-test-027-photo-1.svg",
+      "files/ho-test-027-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-028",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-03-09T11:00:00Z",
+    "incident": {
+      "date": "2026-03-07",
+      "type": "collision",
+      "description": "Scraped the left side against a pillar while parking."
+    },
+    "estimated_amount_eur": 3875.6,
+    "attachments": [
+      "files/ho-test-028-photo-1.svg",
+      "files/ho-test-028-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-029",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-02-03T16:00:00Z",
+    "incident": {
+      "date": "2026-02-03",
+      "type": "collision",
+      "description": "Un vehicule m'a percute par l'arriere."
+    },
+    "estimated_amount_eur": 955.78,
+    "attachments": [
+      "files/ho-test-029-photo-2.svg",
+      "files/ho-test-029-photo-1.svg",
+      "files/ho-test-029-photo-3.svg",
+      "files/ho-test-029-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-030",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-02-24T14:00:00Z",
+    "incident": {
+      "date": "2026-02-23",
+      "type": "collision",
+      "description": "Rayure profonde sur la portiere droite."
+    },
+    "estimated_amount_eur": 1907.85,
+    "attachments": [
+      "files/ho-test-030-repair-estimate.txt",
+      "files/ho-test-030-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-031",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-03-13T18:00:00Z",
+    "incident": {
+      "date": "2026-03-12",
+      "type": "collision",
+      "description": "Scraped the left side against a pillar while parking."
+    },
+    "estimated_amount_eur": 6775.66,
+    "attachments": [
+      "files/ho-test-031-repair-estimate.txt",
+      "files/ho-test-031-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-032",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-04-14T18:00:00Z",
+    "incident": {
+      "date": "2026-04-11",
+      "type": "collision",
+      "description": "Choc sur le cote gauche en sortant du parking."
+    },
+    "estimated_amount_eur": 2891.05,
+    "attachments": [
+      "files/ho-test-032-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-033",
+    "policy_id": "POL-SYN-AUTO-003",
+    "declared_at": "2026-10-21T08:00:00Z",
+    "incident": {
+      "date": "2026-10-19",
+      "type": "mechanical_failure",
+      "description": "Engine stopped working on the highway, no collision."
+    },
+    "estimated_amount_eur": 2623.42,
+    "attachments": [
+      "files/ho-test-033-repair-estimate.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-034",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-04-16T15:00:00Z",
+    "incident": {
+      "date": "2026-04-13",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 1456.06,
+    "attachments": [
+      "files/ho-test-034-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-035",
+    "policy_id": "POL-SYN-AUTO-002",
+    "declared_at": "2026-10-22T18:00:00Z",
+    "incident": {
+      "date": "2026-10-21",
+      "type": "collision",
+      "description": "Choc avant contre un poteau. Major damage, the car is badly damaged. Cela s'est passe pendant la nuit, sans temoin."
+    },
+    "estimated_amount_eur": 2645.12,
+    "attachments": [
+      "files/ho-test-035-photo-1.svg",
+      "files/ho-test-035-repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-036",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-02-09T09:00:00Z",
+    "incident": {
+      "date": "2026-02-06",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 3517.51,
+    "attachments": [
+      "files/ho-test-036-repair-estimate.pdf",
+      "files/ho-test-036-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "HO-TEST-037",
+    "policy_id": "POL-SYN-AUTO-001",
+    "declared_at": "2026-06-22T17:00:00Z",
+    "incident": {
+      "date": "2026-06-21",
+      "type": "collision",
+      "description": "Someone hit me from behind on the highway."
+    },
+    "estimated_amount_eur": 4419.57,
+    "attachments": [
+      "files/ho-test-037-repair-estimate.pdf",
+      "files/ho-test-037-photo-1.svg"
+    ],
+    "reported_by": "policyholder"
+  }
+]

@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-1068
+Vehicle: fictional model VC-03
+Damaged parts: front left door, left fender
+Subtotal: EUR 377.50
+VAT: EUR 75.50
+Total amount (incl. VAT): EUR 453.00
+Estimate date: December 30, 2025
