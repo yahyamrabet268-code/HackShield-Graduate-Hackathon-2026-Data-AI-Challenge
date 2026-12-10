@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-574
+Vehicule: modele fictif VC-02
+Zone: calandre, phare avant
+Montant HT: 2538.35 EUR
+TVA (20%): 507.67 EUR
+Montant total TTC: 3046.02 EUR
+Date du devis: 2026-02-28

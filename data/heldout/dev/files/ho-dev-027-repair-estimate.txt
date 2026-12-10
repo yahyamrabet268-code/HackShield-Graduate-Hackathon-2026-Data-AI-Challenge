@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-6002
+Vehicle: fictional model VC-03
+Damaged parts: rear bumper, tailgate
+Subtotal: EUR 3,272.27
+VAT: EUR 654.45
+Total amount (incl. VAT): EUR 3,926.72
+Estimate date: 2026-03-10

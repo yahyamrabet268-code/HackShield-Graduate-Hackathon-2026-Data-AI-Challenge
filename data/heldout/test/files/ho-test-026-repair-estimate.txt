@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-3175
+Vehicle: fictional model VC-03
+Damaged parts: aile arriere droite
+Subtotal: EUR 2,072.98
+VAT: EUR 414.59
+Total amount (incl. VAT): EUR 2,487.57
+Estimate date: April 12, 2026

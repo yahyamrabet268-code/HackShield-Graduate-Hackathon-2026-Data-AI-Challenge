@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-7408
+Vehicle: fictional model VC-03
+Damaged parts: front right door, right mirror
+Subtotal: EUR 594.82
+VAT: EUR 118.96
+Total amount (incl. VAT): EUR 713.78
+Estimate date: 2026-09-19

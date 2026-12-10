@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-7211
+Vehicle: fictional model VC-03
+Damaged parts: feu arriere, coffre
+Subtotal: EUR 815.83
+VAT: EUR 163.17
+Total amount (incl. VAT): EUR 979.00
+Estimate date: February 7, 2026

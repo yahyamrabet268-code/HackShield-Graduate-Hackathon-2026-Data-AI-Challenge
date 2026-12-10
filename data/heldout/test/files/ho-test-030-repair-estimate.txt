@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-640
+Vehicule: modele fictif VC-02
+Zone: portiere avant droite
+Montant HT: 1.567,48 EUR
+TVA (20%): 313,50 EUR
+Montant total TTC: 1.880,98 EUR
+Date du devis: 14/02/2026

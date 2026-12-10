@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-694
+Vehicule: modele fictif VC-02
+Zone: feu arriere, coffre
+Montant HT: 1 120,09 EUR
+TVA (20%): 224,02 EUR
+Montant total TTC: 1 344,11 EUR
+Date du devis: 15/04/2026

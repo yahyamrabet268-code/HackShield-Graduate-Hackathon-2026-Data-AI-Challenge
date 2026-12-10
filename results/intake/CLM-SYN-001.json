@@ -1,0 +1,193 @@
+{
+  "claim_id": "CLM-SYN-001",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "claim": "The declared incident date is 2026-11-17.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/date",
+      "attributes": {
+        "incident_date": "2026-11-17"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "claim": "The declared incident type is collision.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/type",
+      "attributes": {
+        "incident_type": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "claim": "The customer describes the incident as: \"Lateral impact while parking.\"",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/description",
+      "attributes": {
+        "description": "Lateral impact while parking."
+      }
+    },
+    {
+      "evidence_id": "ev-form-estimated-amount",
+      "source_type": "form",
+      "claim": "The customer declares an estimated amount of 1850 EUR.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/estimated_amount_eur",
+      "attributes": {
+        "amount_eur": 1850.0
+      }
+    },
+    {
+      "evidence_id": "ev-form-policy-id",
+      "source_type": "form",
+      "claim": "The claim refers to policy POL-SYN-AUTO-001.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/policy_id",
+      "attributes": {
+        "policy_id": "POL-SYN-AUTO-001"
+      }
+    },
+    {
+      "evidence_id": "ev-form-attachments",
+      "source_type": "form",
+      "claim": "The claim contains 2 usable attachment(s).",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/attachments",
+      "attributes": {
+        "files": [
+          {
+            "file": "damage-left-side.svg",
+            "kind": "image",
+            "role": "damage_photo",
+            "sha256": "03aa8c99f0cdc1b504bebef5ece87b74e827a89b36994b53ad68b03324c00b06"
+          },
+          {
+            "file": "repair-estimate.txt",
+            "kind": "document",
+            "role": "repair_estimate",
+            "sha256": "490d89f63885bc4236071b5000667a1e3bbd11e0a3cb1e3133f9274ba3d898db"
+          }
+        ],
+        "damage_photos": 1,
+        "repair_estimates": 1
+      }
+    },
+    {
+      "evidence_id": "ev-image-left-side-damage",
+      "source_type": "image",
+      "claim": "The image damage-left-side.svg shows moderate damage on: portiere avant gauche.",
+      "confidence": 0.9,
+      "source_ref": "damage-left-side.svg#portiere-avant-gauche",
+      "attributes": {
+        "view": "left-side",
+        "zone": "portiere avant gauche",
+        "severity": "moderate",
+        "damage_detected": true,
+        "damage_area_ratio": 0.0212,
+        "usable": true,
+        "method": "svg-vector-analysis",
+        "synthetic": true
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-amount",
+      "source_type": "pdf",
+      "claim": "The repair estimate states a total amount of 1850 EUR.",
+      "confidence": 0.99,
+      "source_ref": "repair-estimate.txt#Montant total TTC",
+      "attributes": {
+        "amount_eur": 1850.0,
+        "raw": "1850 EUR"
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-date",
+      "source_type": "pdf",
+      "claim": "The repair estimate is dated 2026-11-18.",
+      "confidence": 0.97,
+      "source_ref": "repair-estimate.txt#Date du devis",
+      "attributes": {
+        "document_date": "2026-11-18"
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-zone",
+      "source_type": "pdf",
+      "claim": "The repair estimate covers these parts: aile avant gauche et portiere avant gauche.",
+      "confidence": 0.95,
+      "source_ref": "repair-estimate.txt#Zone",
+      "attributes": {
+        "zone": "aile avant gauche et portiere avant gauche"
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-reference",
+      "source_type": "pdf",
+      "claim": "The repair estimate reference is DEV-001.",
+      "confidence": 0.97,
+      "source_ref": "repair-estimate.txt#Reference",
+      "attributes": {
+        "reference": "DEV-001"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.05,
+    "level": "low",
+    "signals": [
+      "No fraud signal detected in the available evidence."
+    ],
+    "details": [],
+    "method": "rule-based noisy-OR",
+    "base_risk": 0.05,
+    "review_threshold": 0.6,
+    "disclaimer": "A fraud-risk score is not proof of fraud (clause C-04)."
+  },
+  "consistency": {
+    "status": "consistent",
+    "issues": [],
+    "details": []
+  },
+  "processing": {
+    "status": "complete",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident_type": "collision",
+    "errors": [],
+    "missing_documents": [],
+    "review_flags": [],
+    "agents": {
+      "intake": {
+        "status": "ok",
+        "ms": 18.99,
+        "runs": 1
+      },
+      "form": {
+        "status": "ok",
+        "ms": 0.03,
+        "runs": 1
+      },
+      "image": {
+        "status": "ok",
+        "ms": 2.33,
+        "runs": 1
+      },
+      "document": {
+        "status": "ok",
+        "ms": 2.33,
+        "runs": 1
+      },
+      "checks": {
+        "status": "ok",
+        "ms": 0.17,
+        "runs": 1
+      }
+    },
+    "latency_ms": 26.0,
+    "raw_files_needed_downstream": false
+  }
+}

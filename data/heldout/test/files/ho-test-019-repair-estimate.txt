@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-8254
+Vehicle: fictional model VC-03
+Damaged parts: engine, timing belt
+Subtotal: EUR 698.33
+VAT: EUR 139.67
+Total amount (incl. VAT): EUR 838.00
+Estimate date: 2026-03-25

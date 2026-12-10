@@ -1,0 +1,8 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Estimate No: RE-7551
+Vehicle: fictional model VC-03
+Damaged parts: portiere avant droite
+Subtotal: EUR 1,046.18
+VAT: EUR 209.23
+Total amount (incl. VAT): EUR 1,255.41
+Estimate date: January 14, 2026

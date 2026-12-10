@@ -1,0 +1,187 @@
+{
+  "claim_id": "CLM-SYN-004",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "claim": "The declared incident date is 2026-11-28.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/date",
+      "attributes": {
+        "incident_date": "2026-11-28"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "claim": "The declared incident type is mechanical_failure.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/type",
+      "attributes": {
+        "incident_type": "mechanical_failure"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "claim": "The customer describes the incident as: \"Engine failure without a collision.\"",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/incident/description",
+      "attributes": {
+        "description": "Engine failure without a collision."
+      }
+    },
+    {
+      "evidence_id": "ev-form-estimated-amount",
+      "source_type": "form",
+      "claim": "The customer declares an estimated amount of 3100 EUR.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/estimated_amount_eur",
+      "attributes": {
+        "amount_eur": 3100.0
+      }
+    },
+    {
+      "evidence_id": "ev-form-policy-id",
+      "source_type": "form",
+      "claim": "The claim refers to policy POL-SYN-AUTO-004.",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/policy_id",
+      "attributes": {
+        "policy_id": "POL-SYN-AUTO-004"
+      }
+    },
+    {
+      "evidence_id": "ev-form-attachments",
+      "source_type": "form",
+      "claim": "The claim contains 1 usable attachment(s).",
+      "confidence": 1.0,
+      "source_ref": "claim.json#/attachments",
+      "attributes": {
+        "files": [
+          {
+            "file": "repair-estimate.txt",
+            "kind": "document",
+            "role": "repair_estimate",
+            "sha256": "490d89f63885bc4236071b5000667a1e3bbd11e0a3cb1e3133f9274ba3d898db"
+          }
+        ],
+        "damage_photos": 0,
+        "repair_estimates": 1
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-amount",
+      "source_type": "pdf",
+      "claim": "The repair estimate states a total amount of 1850 EUR.",
+      "confidence": 0.99,
+      "source_ref": "repair-estimate.txt#Montant total TTC",
+      "attributes": {
+        "amount_eur": 1850.0,
+        "raw": "1850 EUR"
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-date",
+      "source_type": "pdf",
+      "claim": "The repair estimate is dated 2026-11-18.",
+      "confidence": 0.97,
+      "source_ref": "repair-estimate.txt#Date du devis",
+      "attributes": {
+        "document_date": "2026-11-18"
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-zone",
+      "source_type": "pdf",
+      "claim": "The repair estimate covers these parts: aile avant gauche et portiere avant gauche.",
+      "confidence": 0.95,
+      "source_ref": "repair-estimate.txt#Zone",
+      "attributes": {
+        "zone": "aile avant gauche et portiere avant gauche"
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-reference",
+      "source_type": "pdf",
+      "claim": "The repair estimate reference is DEV-001.",
+      "confidence": 0.97,
+      "source_ref": "repair-estimate.txt#Reference",
+      "attributes": {
+        "reference": "DEV-001"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.1,
+    "level": "low",
+    "signals": [
+      "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. (+0.05) [ev-form-incident-type, ev-pdf-estimate-zone]"
+    ],
+    "details": [
+      {
+        "code": "estimate_unrelated",
+        "weight": 0.05,
+        "description": "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim.",
+        "evidence_ids": [
+          "ev-form-incident-type",
+          "ev-pdf-estimate-zone"
+        ]
+      }
+    ],
+    "method": "rule-based noisy-OR",
+    "base_risk": 0.05,
+    "review_threshold": 0.6,
+    "disclaimer": "A fraud-risk score is not proof of fraud (clause C-04)."
+  },
+  "consistency": {
+    "status": "consistent",
+    "issues": [
+      "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. [ev-form-incident-type, ev-pdf-estimate-zone]"
+    ],
+    "details": [
+      {
+        "code": "estimate_unrelated",
+        "severity": "low",
+        "message": "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim.",
+        "evidence_ids": [
+          "ev-form-incident-type",
+          "ev-pdf-estimate-zone"
+        ]
+      }
+    ]
+  },
+  "processing": {
+    "status": "complete",
+    "policy_id": "POL-SYN-AUTO-004",
+    "incident_type": "mechanical_failure",
+    "errors": [],
+    "missing_documents": [],
+    "review_flags": [],
+    "agents": {
+      "intake": {
+        "status": "ok",
+        "ms": 14.22,
+        "runs": 1
+      },
+      "form": {
+        "status": "ok",
+        "ms": 0.02,
+        "runs": 1
+      },
+      "document": {
+        "status": "ok",
+        "ms": 2.77,
+        "runs": 1
+      },
+      "checks": {
+        "status": "ok",
+        "ms": 0.06,
+        "runs": 1
+      }
+    },
+    "latency_ms": 18.96,
+    "raw_files_needed_downstream": false
+  }
+}

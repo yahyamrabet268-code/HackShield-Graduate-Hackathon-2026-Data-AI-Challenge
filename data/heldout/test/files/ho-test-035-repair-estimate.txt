@@ -1,0 +1,8 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-159
+Vehicule: modele fictif VC-02
+Zone: pare-chocs avant, capot
+Montant HT: 1.119,25 EUR
+TVA (20%): 223,85 EUR
+Montant total TTC: 1.343,10 EUR
+Date du devis: 26/10/2026
