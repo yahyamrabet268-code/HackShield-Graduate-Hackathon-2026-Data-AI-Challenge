@@ -2,7 +2,7 @@
 
 VeriClaim is a local CPU prototype for traceable automobile-insurance claim triage. It combines a guided claim form, document extraction, image evidence, cited policy rules, an explainable fraud-risk score and human-review routing. A separate assistant routes general questions to policy retrieval or directs customers to claim intake.
 
-The implementation is integrated on `BRANCH_tetouanelit`. This is the team-approved **provisional** branch name; the registered squad name still needs confirmation. VeriClaim is the project name.
+**Team:** tetouanelit. The implementation is integrated on `BRANCH_tetouanelit`. VeriClaim is the project name.
 
 ## Install from a fresh clone
 
