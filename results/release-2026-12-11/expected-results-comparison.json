@@ -1,0 +1,65 @@
+{
+  "run_utc": "2026-12-11T02:25:13.121239+00:00",
+  "source": "data/synthetic-dataset/expected-results.json",
+  "scope": "Read-only comparison of saved workflow output; no changes to evaluator, fixtures, expected results or source.",
+  "all_required_citations_present": false,
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "decision_matches": true,
+      "route_matches": true,
+      "fraud_level_matches": true,
+      "expected_required_citations": [
+        "C-01",
+        "C-05"
+      ],
+      "actual_decision_clause_ids": [
+        "C-01",
+        "C-05"
+      ],
+      "missing_required_citations": []
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "decision_matches": true,
+      "route_matches": true,
+      "fraud_level_matches": true,
+      "expected_required_citations": [
+        "C-03"
+      ],
+      "actual_decision_clause_ids": [
+        "C-03"
+      ],
+      "missing_required_citations": []
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "decision_matches": true,
+      "route_matches": true,
+      "fraud_level_matches": true,
+      "expected_required_citations": [
+        "C-01",
+        "C-04"
+      ],
+      "actual_decision_clause_ids": [
+        "C-04"
+      ],
+      "missing_required_citations": [
+        "C-01"
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "decision_matches": true,
+      "route_matches": true,
+      "fraud_level_matches": true,
+      "expected_required_citations": [
+        "C-02"
+      ],
+      "actual_decision_clause_ids": [
+        "C-02"
+      ],
+      "missing_required_citations": []
+    }
+  ]
+}

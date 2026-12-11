@@ -1,0 +1,220 @@
+{
+  "run_utc": "2026-12-11T02:17:17.945073+00:00",
+  "scope": "Four supplied synthetic claims; existing workflow unchanged; history disabled; no live LLM/CLIP inference.",
+  "checks_scope": "Existing validate_store plus decision citation ID and contract evidence checks. Official JSON Schema validation is recorded separately.",
+  "total": 4,
+  "passed": 4,
+  "decision_and_route_matches": 4,
+  "review_rate": 0.5,
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "decision": "covered",
+      "route": "automatic",
+      "eligible_amount_eur": 1550.0,
+      "fraud_score": 0.05,
+      "clause_ids": [
+        "C-01",
+        "C-05"
+      ],
+      "citations": [
+        {
+          "evidence_id": "ev-workflow-assessment",
+          "source_ref": "EvidenceStore#/processing"
+        },
+        {
+          "evidence_id": "ev-form-policy-id",
+          "source_ref": "claim.json#/policy_id"
+        },
+        {
+          "evidence_id": "ev-policy-record",
+          "source_ref": "data/synthetic-dataset/policies.json#/0"
+        },
+        {
+          "evidence_id": "ev-form-incident-type",
+          "source_ref": "claim.json#/incident/type"
+        },
+        {
+          "evidence_id": "ev-form-description",
+          "source_ref": "claim.json#/incident/description"
+        },
+        {
+          "evidence_id": "ev-form-incident-date",
+          "source_ref": "claim.json#/incident/date"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-amount",
+          "source_ref": "repair-estimate.txt#Montant total TTC"
+        },
+        {
+          "evidence_id": "ev-image-left-side-damage",
+          "source_ref": "damage-left-side.svg#portiere-avant-gauche"
+        },
+        {
+          "evidence_id": "ev-contract-c-01",
+          "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L3-L5"
+        },
+        {
+          "evidence_id": "ev-contract-c-05",
+          "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L19-L21"
+        }
+      ],
+      "checks": {
+        "expected_outcome_matches": true,
+        "existing_store_validator_passed": true,
+        "all_decision_citation_ids_exist": true,
+        "all_clause_ids_have_contract_evidence": true
+      },
+      "validation_errors": [],
+      "missing_citations": [],
+      "workflow_latency_ms": 40.61
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "decision": "undetermined",
+      "route": "human_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.19,
+      "clause_ids": [
+        "C-03"
+      ],
+      "citations": [
+        {
+          "evidence_id": "ev-workflow-assessment",
+          "source_ref": "EvidenceStore#/processing"
+        },
+        {
+          "evidence_id": "ev-form-missing-repair-estimate",
+          "source_ref": "claim.json#/attachments"
+        },
+        {
+          "evidence_id": "ev-form-description",
+          "source_ref": "claim.json#/incident/description"
+        },
+        {
+          "evidence_id": "ev-image-front-bumper-clear",
+          "source_ref": "damage-front-bumper.svg#pare-chocs-avant"
+        },
+        {
+          "evidence_id": "ev-contract-c-03",
+          "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L11-L13"
+        }
+      ],
+      "checks": {
+        "expected_outcome_matches": true,
+        "existing_store_validator_passed": true,
+        "all_decision_citation_ids_exist": true,
+        "all_clause_ids_have_contract_evidence": true
+      },
+      "validation_errors": [],
+      "missing_citations": [],
+      "workflow_latency_ms": 31.32
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "decision": "undetermined",
+      "route": "fraud_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.9,
+      "clause_ids": [
+        "C-04"
+      ],
+      "citations": [
+        {
+          "evidence_id": "ev-workflow-assessment",
+          "source_ref": "EvidenceStore#/processing"
+        },
+        {
+          "evidence_id": "ev-form-description",
+          "source_ref": "claim.json#/incident/description"
+        },
+        {
+          "evidence_id": "ev-form-estimated-amount",
+          "source_ref": "claim.json#/estimated_amount_eur"
+        },
+        {
+          "evidence_id": "ev-form-incident-date",
+          "source_ref": "claim.json#/incident/date"
+        },
+        {
+          "evidence_id": "ev-image-left-side-damage",
+          "source_ref": "damage-left-side.svg#portiere-avant-gauche"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-amount",
+          "source_ref": "repair-estimate.txt#Montant total TTC"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-date",
+          "source_ref": "repair-estimate.txt#Date du devis"
+        },
+        {
+          "evidence_id": "ev-contract-c-04",
+          "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L15-L17"
+        }
+      ],
+      "checks": {
+        "expected_outcome_matches": true,
+        "existing_store_validator_passed": true,
+        "all_decision_citation_ids_exist": true,
+        "all_clause_ids_have_contract_evidence": true
+      },
+      "validation_errors": [],
+      "missing_citations": [],
+      "workflow_latency_ms": 39.89
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "decision": "not_covered",
+      "route": "automatic",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.1,
+      "clause_ids": [
+        "C-02"
+      ],
+      "citations": [
+        {
+          "evidence_id": "ev-workflow-assessment",
+          "source_ref": "EvidenceStore#/processing"
+        },
+        {
+          "evidence_id": "ev-form-policy-id",
+          "source_ref": "claim.json#/policy_id"
+        },
+        {
+          "evidence_id": "ev-policy-record",
+          "source_ref": "data/synthetic-dataset/policies.json#/3"
+        },
+        {
+          "evidence_id": "ev-form-incident-type",
+          "source_ref": "claim.json#/incident/type"
+        },
+        {
+          "evidence_id": "ev-form-description",
+          "source_ref": "claim.json#/incident/description"
+        },
+        {
+          "evidence_id": "ev-form-incident-date",
+          "source_ref": "claim.json#/incident/date"
+        },
+        {
+          "evidence_id": "ev-pdf-estimate-zone",
+          "source_ref": "repair-estimate.txt#Zone"
+        },
+        {
+          "evidence_id": "ev-contract-c-02",
+          "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L7-L9"
+        }
+      ],
+      "checks": {
+        "expected_outcome_matches": true,
+        "existing_store_validator_passed": true,
+        "all_decision_citation_ids_exist": true,
+        "all_clause_ids_have_contract_evidence": true
+      },
+      "validation_errors": [],
+      "missing_citations": [],
+      "workflow_latency_ms": 31.05
+    }
+  ]
+}

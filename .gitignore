@@ -17,3 +17,5 @@ participants-email-list*.txt
 build/
 dist/
 *.egg-info/
+/data/vehide/*
+!/data/vehide/README.md

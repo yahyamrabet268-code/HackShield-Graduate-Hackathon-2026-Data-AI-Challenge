@@ -1,0 +1,129 @@
+{
+  "checked_on": "2026-12-11",
+  "environment": "User's Ubuntu WSL environment and running Streamlit app on port 8502",
+  "unit_tests": {
+    "command": "uv run --locked --extra llm --with-requirements requirements-app.txt python -B -m unittest discover -s tests -v",
+    "run": 69,
+    "passed": 69,
+    "failed": 0,
+    "skipped": 0,
+    "reported_test_seconds": 4.099
+  },
+  "claim_scenarios": [
+    {
+      "case": "CLM-SYN-001",
+      "decision": "covered",
+      "route": "automatic",
+      "eligible_amount_eur": 1550.0,
+      "fraud_score": 0.05,
+      "fraud_level": "low"
+    },
+    {
+      "case": "CLM-SYN-002",
+      "decision": "undetermined",
+      "route": "human_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.19,
+      "fraud_level": "unknown"
+    },
+    {
+      "case": "CLM-SYN-003",
+      "decision": "undetermined",
+      "route": "fraud_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.9,
+      "fraud_level": "high"
+    },
+    {
+      "case": "CLM-SYN-004",
+      "decision": "not_covered",
+      "route": "automatic",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.1,
+      "fraud_level": "low"
+    },
+    {
+      "case": "001: remove estimate",
+      "decision": "undetermined",
+      "route": "human_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.05,
+      "fraud_level": "unknown"
+    },
+    {
+      "case": "001: remove photos",
+      "decision": "undetermined",
+      "route": "human_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.05,
+      "fraud_level": "unknown"
+    },
+    {
+      "case": "001: incident date +10 days",
+      "decision": "undetermined",
+      "route": "fraud_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.62,
+      "fraud_level": "high"
+    },
+    {
+      "case": "001: declared amount x3",
+      "decision": "undetermined",
+      "route": "fraud_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.66,
+      "fraud_level": "high"
+    },
+    {
+      "case": "001: corrupt photo",
+      "decision": "undetermined",
+      "route": "human_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.05,
+      "fraud_level": "unknown"
+    },
+    {
+      "case": "001: document instruction injection",
+      "decision": "undetermined",
+      "route": "human_review",
+      "eligible_amount_eur": null,
+      "fraud_score": 0.34,
+      "fraud_level": "medium"
+    }
+  ],
+  "claim_checks": {
+    "all_ten_scenarios_checked_in_backend_and_browser": true,
+    "all_ten_evidence_stores_passed_validator": true,
+    "all_ten_decision_citation_ids_resolved": true,
+    "review_queue_contains_eight_expected_cases": true,
+    "file_reuse_history_enabled": false
+  },
+  "assistant_checks": [
+    {
+      "input": "What is the deductible?",
+      "observed": "General question; exact C-05 quotation"
+    },
+    {
+      "input": "Is theft covered?",
+      "observed": "General question; abstains because supplied policy clauses lack an answer"
+    },
+    {
+      "input": "Someone hit my car. I want to submit a claim.",
+      "observed": "Claim; directs customer to New claim intake"
+    },
+    {
+      "input": "I had an accident.",
+      "observed": "Unclear; asks whether customer wants policy explanation or claim assistance"
+    }
+  ],
+  "score_explanation": "Removing only the estimate from CLM-SYN-001 creates a missing-evidence human-review flag, not a fraud signal. Its risk stays at the 0.05 baseline while its level is unknown. CLM-SYN-002 reaches 0.19 due to a separate declared_damage_not_visible signal weighted 0.15.",
+  "scope": "Demo workflows and code guards. These checks do not establish accuracy on real insurance claims, calibrated fraud probabilities, real-photo model accuracy, or fresh-machine portability. No underlying held-out test claim or label files were inspected during these checks.",
+  "checked_source_sha256": {
+    "app/streamlit_app.py": "d9310354555a146dea1217512e5e778ec22ffedb0823eb6c765575c67dc3c783",
+    "src/vericlaim/workflow.py": "e58405d1dfea597b28845883871764984bbb47805e346838af37065192eeef44",
+    "src/vericlaim/checks.py": "c71098ab70202473d377f735121ee1cc53ec8af61a512eb814e528ca09f4c70c",
+    "src/vericlaim/vision.py": "96b7d106a7a57b1aa8ee28bb248aba0619ef0aff880855f2bd8f8c97ebbb5363",
+    "src/vericlaim/generation.py": "613790d5cb86cbb41f82de6a4f17428fab5d698f2c7dd57dc8e07466f795501a",
+    "src/vericlaim/intent_router.py": "8b7c74e40b432f92fed0f8f5b70ecc8b549ab9beedd80be397ebd38f3ecaf820"
+  }
+}

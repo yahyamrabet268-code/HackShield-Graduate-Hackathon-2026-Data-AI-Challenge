@@ -72,18 +72,41 @@ except ImportError:
 # Running a claim
 # --------------------------------------------------------------------------
 
-def run_claim(raw_claim: dict, base_dir: Path, allowed_root: Path) -> tuple[dict, dict | None]:
-    """Return (evidence_store, decision). Decision is None until the policy side is connected."""
-    if process_claim is not None:
-        result = process_claim(raw_claim, base_dir, allowed_root=allowed_root)
-        store, decision = result["evidence_store"], result.get("decision")
-    else:
-        history = ClaimHistory() if st.session_state.get("use_history") else None
-        store, decision = build_evidence_store(raw_claim, base_dir, allowed_root=allowed_root, history=history), None
-    if ReviewQueue().submit(store, decision):
-        st.toast(f"{store['claim_id']} added to the review queue")
-    return store, decision
+def run_claim(
+    raw_claim: dict,
+    base_dir: Path,
+    allowed_root: Path,
+) -> tuple[dict, dict | None]:
+    history = (
+        ClaimHistory()
+        if st.session_state.get("use_history")
+        else None
+    )
 
+    if process_claim is not None:
+        result = process_claim(
+            raw_claim,
+            base_dir,
+            allowed_root=allowed_root,
+            history=history,
+        )
+        store = result["evidence_store"]
+        decision = result["decision"]
+    else:
+        store = build_evidence_store(
+            raw_claim,
+            base_dir,
+            allowed_root=allowed_root,
+            history=history,
+        )
+        decision = None
+
+    if ReviewQueue().submit(store, decision):
+        st.toast(
+            f"{store['claim_id']} added to the review queue"
+        )
+
+    return store, decision
 
 def attachment_names(claim: dict) -> list[str]:
     return [entry if isinstance(entry, str) else entry.get("path", "") for entry in claim.get("attachments", [])]

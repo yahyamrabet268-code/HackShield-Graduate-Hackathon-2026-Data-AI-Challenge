@@ -1,0 +1,152 @@
+{
+  "run_utc": "2026-12-11T02:21:16.115107+00:00",
+  "validator": "jsonschema.Draft202012Validator",
+  "schema": "contracts/evidence-store.schema.json",
+  "passed": true,
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "schema_errors": [],
+      "contract_sources": [
+        {
+          "evidence_id": "ev-contract-c-01",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-02",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-03",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-04",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-05",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "schema_errors": [],
+      "contract_sources": [
+        {
+          "evidence_id": "ev-contract-c-01",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-02",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-03",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-04",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-05",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "schema_errors": [],
+      "contract_sources": [
+        {
+          "evidence_id": "ev-contract-c-01",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-02",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-03",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-04",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-05",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "schema_errors": [],
+      "contract_sources": [
+        {
+          "evidence_id": "ev-contract-c-01",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-02",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-03",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-04",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        },
+        {
+          "evidence_id": "ev-contract-c-05",
+          "file_exists": true,
+          "line_range_exists": true,
+          "source_hash_matches": true
+        }
+      ]
+    }
+  ]
+}

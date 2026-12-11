@@ -1,39 +1,47 @@
-"""Optional photo analysis with a zero-shot vision-language model (CLIP).
+"""CPU CLIP baseline. Scores are uncalibrated relative similarities.
 
-CLIP compares the photo with short text descriptions ("a photo of a car with a
-dent", "a photo of an undamaged car", ...) and returns probabilities. It needs
-no training, which makes it usable on real photos before a VehiDE-trained
-detector exists. It runs locally on CPU (no API, no cost per claim).
-
-Enabled automatically when ``torch`` and ``transformers`` are installed.
-Set ``VERICLAIM_VISION=off`` to disable it, or ``VERICLAIM_VISION_MODEL`` to
-use another CLIP checkpoint. The first run downloads the model (~600 MB).
+Binary damage scoring is separate from the seven damage-type labels.
+Legacy output keys remain compatible with the claim intake code.
 """
 
 from __future__ import annotations
 
+import math
 import os
 import threading
 from functools import cache
 
 MODEL_ID = os.environ.get("VERICLAIM_VISION_MODEL", "openai/clip-vit-base-patch32")
-
-VEHICLE = ["a photo of a car", "a photo of a damaged car", "a close-up photo of a car body panel"]
-NOT_VEHICLE = ["a photo of a document", "a photo of a person", "a photo of a landscape",
-               "a screenshot of text", "a photo of an animal", "a photo of a building"]
+VEHICLE = (
+    "a photo of a car", "a photo of a damaged car",
+    "a close-up photo of a car body panel",
+)
+NOT_VEHICLE = (
+    "a photo of a document", "a photo of a person", "a photo of a landscape",
+    "a screenshot of text", "a photo of an animal", "a photo of a building",
+)
+DAMAGED = ("a photo of a damaged car", "a photo of a car with visible damage")
+INTACT = ("a photo of an undamaged car", "a photo of a clean car in perfect condition")
 DAMAGE = {
-    "dent": "a photo of a car with a dent",
-    "scratch": "a photo of a car with scratches on the paint",
+    "scratch": "a photo of scratches on the paint of a car",
+    "dent": "a photo of a dent in a car body panel",
     "broken_glass": "a photo of a car with a broken window",
-    "broken_lamp": "a photo of a car with a broken headlight",
-    "crushed": "a photo of a badly crushed car after a crash",
+    "broken_lamp": "a photo of a car with a broken headlight or taillight",
+    "missing_part": "a photo of a car with a missing body part",
+    "torn": "a photo of a torn or ripped car body panel",
+    "punctured": "a photo of a hole or puncture in a car body panel",
 }
-INTACT = ["a photo of an undamaged car", "a photo of a clean car in perfect condition"]
-VIEWS = {"front": "a photo of the front of a car", "rear": "a photo of the back of a car",
-         "side": "a photo of the side of a car"}
-SEVERITY_BY_TYPE = {"scratch": "minor", "dent": "moderate", "broken_lamp": "moderate",
-                    "broken_glass": "moderate", "crushed": "severe"}
-
+VIEWS = {
+    "front": "a photo of the front of a car",
+    "rear": "a photo of the back of a car",
+    "side": "a photo of the side of a car",
+}
+# Compatibility heuristic only; CLIP does not measure repair severity.
+SEVERITY_BY_TYPE = {
+    "scratch": "minor", "dent": "moderate", "broken_glass": "moderate",
+    "broken_lamp": "moderate", "missing_part": "moderate",
+    "torn": "moderate", "punctured": "moderate",
+}
 _lock = threading.Lock()
 
 
@@ -43,6 +51,7 @@ def available() -> bool:
     try:
         import torch  # noqa: F401
         import transformers  # noqa: F401
+        import PIL  # noqa: F401
     except ImportError:
         return False
     return True
@@ -52,7 +61,7 @@ def available() -> bool:
 def _model():
     from transformers import CLIPModel, CLIPProcessor
 
-    model = CLIPModel.from_pretrained(MODEL_ID)
+    model = CLIPModel.from_pretrained(MODEL_ID).to("cpu")
     model.eval()
     return model, CLIPProcessor.from_pretrained(MODEL_ID)
 
@@ -65,53 +74,68 @@ def _text_features(prompts: tuple[str, ...]):
     inputs = processor(text=list(prompts), return_tensors="pt", padding=True)
     with torch.no_grad():
         features = model.get_text_features(**inputs)
-    return features / features.norm(dim=-1, keepdim=True)
+    return features / features.norm(dim=-1, keepdim=True).clamp_min(1e-12)
 
 
 def _image_features(image):
     import torch
 
     model, processor = _model()
-    inputs = processor(images=image, return_tensors="pt")
+    inputs = processor(images=image.convert("RGB"), return_tensors="pt")
     with torch.no_grad():
         features = model.get_image_features(**inputs)
-    return features / features.norm(dim=-1, keepdim=True)
+    return features / features.norm(dim=-1, keepdim=True).clamp_min(1e-12)
 
 
 def _probabilities(image_features, prompts: list[str]) -> list[float]:
-    """Softmax over the prompts, like CLIP's own logits_per_image."""
+    """Relative softmax scores among prompts; not calibrated confidence."""
     model, _ = _model()
     logits = model.logit_scale.exp() * image_features @ _text_features(tuple(prompts)).T
     return logits[0].softmax(dim=0).tolist()
 
 
+def _group_probabilities(image_features, groups) -> list[float]:
+    """Average prompt mass per group, removing the larger-group count advantage."""
+    if not groups or any(not group for group in groups):
+        raise ValueError("Prompt groups must be non-empty.")
+    prompts = [prompt for group in groups for prompt in group]
+    scores = _probabilities(image_features, prompts)
+    if len(scores) != len(prompts) or any(not math.isfinite(p) or p < 0 for p in scores):
+        raise ValueError("CLIP returned invalid prompt scores.")
+    means, offset = [], 0
+    for group in groups:
+        means.append(sum(scores[offset:offset + len(group)]) / len(group))
+        offset += len(group)
+    total = sum(means)
+    if not math.isfinite(total) or total <= 0:
+        raise ValueError("CLIP returned unusable group scores.")
+    return [value / total for value in means]
+
+
 def analyse_photo(image) -> dict:
-    """Return vehicle check, damage probability, damage type, view and severity."""
+    """Return independent vehicle/damage scores and seven damage-type scores."""
     import torch
 
-    with _lock, torch.no_grad():  # one model, shared by the parallel specialists
-        features = _image_features(image.convert("RGB"))
-        vehicle_p = _probabilities(features, VEHICLE + NOT_VEHICLE)
-        damage_p = _probabilities(features, list(DAMAGE.values()) + INTACT)
-        view_scores = _probabilities(features, list(VIEWS.values()))
-    is_vehicle = sum(vehicle_p[: len(VEHICLE)])
-
-    damaged_total = sum(damage_p[: len(DAMAGE)])
-    types = dict(zip(DAMAGE, damage_p[: len(DAMAGE)]))
-    damage_type = max(types, key=types.get)
-
-    view_p = dict(zip(VIEWS, view_scores))
-    view = max(view_p, key=view_p.get)
-
-    damaged = damaged_total >= 0.5
+    with _lock, torch.no_grad():
+        features = _image_features(image)
+        vehicle_score = _group_probabilities(features, (VEHICLE, NOT_VEHICLE))[0]
+        damage_score = _group_probabilities(features, (DAMAGED, INTACT))[0]
+        types = dict(zip(DAMAGE, _probabilities(features, list(DAMAGE.values()))))
+        views = dict(zip(VIEWS, _probabilities(features, list(VIEWS.values()))))
+    top_type = max(types, key=types.get)
+    view = max(views, key=views.get)
+    detected = vehicle_score > 0.5 and damage_score > 0.5
     return {
-        "is_vehicle": round(is_vehicle, 3),
-        "damage_probability": round(damaged_total, 3),
-        "damage_detected": damaged,
-        "damage_type": damage_type if damaged else None,
-        "damage_type_scores": {k: round(v, 3) for k, v in types.items()},
-        "severity": SEVERITY_BY_TYPE[damage_type] if damaged else "none",
+        "is_vehicle": vehicle_score,
+        "damage_probability": damage_score,  # Legacy name: uncalibrated score.
+        "damage_detected": detected,
+        "damage_type": top_type if detected else None,
+        "damage_type_scores": types,
+        "severity": SEVERITY_BY_TYPE[top_type] if detected else "none",
+        "severity_basis": "heuristic_from_damage_type_not_measured",
         "view": view,
-        "view_confidence": round(view_p[view], 3),
+        "view_confidence": views[view],
         "model": MODEL_ID,
+        "score_kind": "uncalibrated_clip_relative_softmax",
+        "scoring_version": "group_mean_v1",
     }

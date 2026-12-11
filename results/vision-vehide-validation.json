@@ -1,0 +1,537 @@
+{
+  "dataset": "VehiDE",
+  "split": "validation",
+  "annotation_file": "0Val_via_annos.json",
+  "available_validation_images": 2324,
+  "sample_size": 20,
+  "seed": 7,
+  "model": "openai/clip-vit-base-patch32",
+  "scoring_version": "group_mean_v1",
+  "threshold": 0.5,
+  "selected_files": [
+    "15102020_085343image84950.jpg",
+    "07012020_141255image703663.jpg",
+    "20012020_094147image338044.jpg",
+    "03012020_094441image843937.jpg",
+    "04012020_152016image305099.jpg",
+    "IMG_1583817225464_1584098617655.jpg",
+    "06012020_094141image172728.jpg",
+    "17012020_140822image39141.jpg",
+    "03012020_114857image449117.jpg",
+    "31012020_101434image225395.jpg",
+    "10012020_082649image244311.jpg",
+    "03012020_081803image163755.jpg",
+    "06012020_081022image444948.jpg",
+    "23042020_151440image107923.jpg",
+    "21012020_094813image34142.jpg",
+    "03112020_151210image247624.jpg",
+    "11069_14_55_38_7C18FECF.jpg",
+    "06012020_091533image951731.jpg",
+    "ce88523d307dc823916c.jpg",
+    "22012020_084727image225296.jpg"
+  ],
+  "sample_label_image_counts": {
+    "missing_part": 4,
+    "scratch": 7,
+    "torn": 2,
+    "broken_glass": 4,
+    "dent": 5,
+    "punctured": 2,
+    "broken_lamp": 4
+  },
+  "summary": {
+    "attempted": 20,
+    "successful": 20,
+    "failed": 0,
+    "vehicle_acceptance_rate": 1.0,
+    "end_to_end_damage_recall": 0.75,
+    "end_to_end_top1_label_membership_rate": 0.2,
+    "classification_only_top1_membership_rate": 0.25,
+    "classification_only_denominator": 20,
+    "damage_precision": null,
+    "false_positive_rate": null,
+    "initialization_download_and_warmup_ms": 213578.5,
+    "inference_latency_ms": {
+      "mean": 103.5,
+      "p95": 170.2
+    }
+  },
+  "limits": [
+    "Small-sample smoke test; not a reliable estimate of deployment accuracy.",
+    "All evaluated images have annotated damage; precision and false positives are unmeasured.",
+    "Top-1 membership matches any annotated image label; not full multilabel accuracy or mAP.",
+    "Classification-only membership ignores vehicle/damage gates; its denominator is successful inference.",
+    "End-to-end denominators include every selected image, including inference failures.",
+    "CLIP scores are uncalibrated; severity is a heuristic, not measured damage severity."
+  ],
+  "per_image": [
+    {
+      "file": "15102020_085343image84950.jpg",
+      "ground_truth_labels": [
+        "missing_part",
+        "scratch"
+      ],
+      "predicted_type": "torn",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 74.66949100489728,
+      "vehicle_score": 0.9999244197155603,
+      "damage_score": 0.7097210337038657,
+      "damage_type_scores": {
+        "scratch": 0.010294599458575249,
+        "dent": 0.26463064551353455,
+        "broken_glass": 0.017605174332857132,
+        "broken_lamp": 0.043462418019771576,
+        "missing_part": 0.05779433622956276,
+        "torn": 0.4510904550552368,
+        "punctured": 0.15512241423130035
+      }
+    },
+    {
+      "file": "07012020_141255image703663.jpg",
+      "ground_truth_labels": [
+        "scratch"
+      ],
+      "predicted_type": "dent",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 170.22991299745627,
+      "vehicle_score": 0.9994800745488448,
+      "damage_score": 0.7338100994449072,
+      "damage_type_scores": {
+        "scratch": 0.11859120428562164,
+        "dent": 0.6211293935775757,
+        "broken_glass": 0.014195992611348629,
+        "broken_lamp": 0.0023783824872225523,
+        "missing_part": 0.012096220627427101,
+        "torn": 0.1589030772447586,
+        "punctured": 0.07270576804876328
+      }
+    },
+    {
+      "file": "20012020_094147image338044.jpg",
+      "ground_truth_labels": [
+        "torn"
+      ],
+      "predicted_type": "dent",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 70.87403100013034,
+      "vehicle_score": 0.9999588543939907,
+      "damage_score": 0.7895238918119266,
+      "damage_type_scores": {
+        "scratch": 0.012110616080462933,
+        "dent": 0.7739368081092834,
+        "broken_glass": 0.00027113649412058294,
+        "broken_lamp": 0.0039998930878937244,
+        "missing_part": 0.004091866780072451,
+        "torn": 0.09342455118894577,
+        "punctured": 0.11216507107019424
+      }
+    },
+    {
+      "file": "03012020_094441image843937.jpg",
+      "ground_truth_labels": [
+        "broken_glass"
+      ],
+      "predicted_type": "punctured",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 103.79915000521578,
+      "vehicle_score": 0.99894642077756,
+      "damage_score": 0.5761899647613633,
+      "damage_type_scores": {
+        "scratch": 0.007611447013914585,
+        "dent": 0.2959834337234497,
+        "broken_glass": 0.031671203672885895,
+        "broken_lamp": 0.0008936881786212325,
+        "missing_part": 0.02724059298634529,
+        "torn": 0.15111388266086578,
+        "punctured": 0.4854857325553894
+      }
+    },
+    {
+      "file": "04012020_152016image305099.jpg",
+      "ground_truth_labels": [
+        "dent",
+        "punctured",
+        "scratch"
+      ],
+      "predicted_type": "missing_part",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 74.88279900280759,
+      "vehicle_score": 0.9999585975413187,
+      "damage_score": 0.8164264752803341,
+      "damage_type_scores": {
+        "scratch": 0.06746266037225723,
+        "dent": 0.08599835634231567,
+        "broken_glass": 0.16543136537075043,
+        "broken_lamp": 0.10604158788919449,
+        "missing_part": 0.28827401995658875,
+        "torn": 0.27343153953552246,
+        "punctured": 0.013360543176531792
+      }
+    },
+    {
+      "file": "IMG_1583817225464_1584098617655.jpg",
+      "ground_truth_labels": [
+        "broken_glass"
+      ],
+      "predicted_type": "dent",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 394.9837270047283,
+      "vehicle_score": 0.9962131342122995,
+      "damage_score": 0.5914096246649874,
+      "damage_type_scores": {
+        "scratch": 0.024459531530737877,
+        "dent": 0.6466184258460999,
+        "broken_glass": 0.061418578028678894,
+        "broken_lamp": 0.12135634571313858,
+        "missing_part": 0.07452031224966049,
+        "torn": 0.03779885545372963,
+        "punctured": 0.03382791578769684
+      }
+    },
+    {
+      "file": "06012020_094141image172728.jpg",
+      "ground_truth_labels": [
+        "broken_lamp"
+      ],
+      "predicted_type": "broken_lamp",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": true,
+      "end_to_end_match": true,
+      "inference_ms": 86.21408600447467,
+      "vehicle_score": 0.9993210621333184,
+      "damage_score": 0.5144992683455893,
+      "damage_type_scores": {
+        "scratch": 0.0030026130843907595,
+        "dent": 0.015667496249079704,
+        "broken_glass": 0.0005918577080592513,
+        "broken_lamp": 0.846651017665863,
+        "missing_part": 0.006171653047204018,
+        "torn": 0.006319527979940176,
+        "punctured": 0.12159580737352371
+      }
+    },
+    {
+      "file": "17012020_140822image39141.jpg",
+      "ground_truth_labels": [
+        "broken_lamp"
+      ],
+      "predicted_type": "broken_glass",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 96.36168100405484,
+      "vehicle_score": 0.9996099288910009,
+      "damage_score": 0.5147394827163527,
+      "damage_type_scores": {
+        "scratch": 0.25226259231567383,
+        "dent": 0.06479232013225555,
+        "broken_glass": 0.4302334189414978,
+        "broken_lamp": 0.05624628812074661,
+        "missing_part": 0.16800177097320557,
+        "torn": 0.012770635075867176,
+        "punctured": 0.0156929362565279
+      }
+    },
+    {
+      "file": "03012020_114857image449117.jpg",
+      "ground_truth_labels": [
+        "broken_lamp"
+      ],
+      "predicted_type": "broken_lamp",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": true,
+      "end_to_end_match": true,
+      "inference_ms": 75.75335800356697,
+      "vehicle_score": 0.9992566285916913,
+      "damage_score": 0.6271838242061819,
+      "damage_type_scores": {
+        "scratch": 0.0032071243040263653,
+        "dent": 0.04422251880168915,
+        "broken_glass": 0.0016139758517965674,
+        "broken_lamp": 0.8595972657203674,
+        "missing_part": 0.014940031804144382,
+        "torn": 0.07388608902692795,
+        "punctured": 0.0025329827331006527
+      }
+    },
+    {
+      "file": "31012020_101434image225395.jpg",
+      "ground_truth_labels": [
+        "dent"
+      ],
+      "predicted_type": "torn",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 66.72354599868413,
+      "vehicle_score": 0.999910855466586,
+      "damage_score": 0.7455658964459574,
+      "damage_type_scores": {
+        "scratch": 0.004875205922871828,
+        "dent": 0.045682575553655624,
+        "broken_glass": 0.01032106764614582,
+        "broken_lamp": 0.010654076933860779,
+        "missing_part": 0.021891999989748,
+        "torn": 0.9008026719093323,
+        "punctured": 0.005772282835096121
+      }
+    },
+    {
+      "file": "10012020_082649image244311.jpg",
+      "ground_truth_labels": [
+        "missing_part"
+      ],
+      "predicted_type": "torn",
+      "vehicle_accepted": true,
+      "damage_detected": false,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 76.49365800170926,
+      "vehicle_score": 0.9972989833745044,
+      "damage_score": 0.335185316853512,
+      "damage_type_scores": {
+        "scratch": 0.00015029411588329822,
+        "dent": 0.011357429437339306,
+        "broken_glass": 0.00037831964436918497,
+        "broken_lamp": 0.001314883353188634,
+        "missing_part": 0.04069393500685692,
+        "torn": 0.9374898672103882,
+        "punctured": 0.008615262806415558
+      }
+    },
+    {
+      "file": "03012020_081803image163755.jpg",
+      "ground_truth_labels": [
+        "dent",
+        "scratch"
+      ],
+      "predicted_type": "scratch",
+      "vehicle_accepted": true,
+      "damage_detected": false,
+      "classification_only_match": true,
+      "end_to_end_match": false,
+      "inference_ms": 126.41442399763037,
+      "vehicle_score": 0.9999377677853396,
+      "damage_score": 0.4680202920424764,
+      "damage_type_scores": {
+        "scratch": 0.6428874731063843,
+        "dent": 0.33618637919425964,
+        "broken_glass": 0.000718222523573786,
+        "broken_lamp": 0.00034329158370383084,
+        "missing_part": 0.003911387640982866,
+        "torn": 0.015051131136715412,
+        "punctured": 0.0009021424339152873
+      }
+    },
+    {
+      "file": "06012020_081022image444948.jpg",
+      "ground_truth_labels": [
+        "broken_lamp",
+        "scratch"
+      ],
+      "predicted_type": "torn",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 99.44663199712522,
+      "vehicle_score": 0.9999813308444457,
+      "damage_score": 0.9553863569070303,
+      "damage_type_scores": {
+        "scratch": 0.013901418074965477,
+        "dent": 0.03760634735226631,
+        "broken_glass": 0.006908569484949112,
+        "broken_lamp": 0.03504882752895355,
+        "missing_part": 0.005773757118731737,
+        "torn": 0.8928143978118896,
+        "punctured": 0.007946726866066456
+      }
+    },
+    {
+      "file": "23042020_151440image107923.jpg",
+      "ground_truth_labels": [
+        "broken_glass"
+      ],
+      "predicted_type": "torn",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 75.33315800537821,
+      "vehicle_score": 0.9995587200032471,
+      "damage_score": 0.7411183348187138,
+      "damage_type_scores": {
+        "scratch": 0.00607188930734992,
+        "dent": 0.013798241503536701,
+        "broken_glass": 0.3918755352497101,
+        "broken_lamp": 0.0005629056831821799,
+        "missing_part": 0.006196159869432449,
+        "torn": 0.5763444900512695,
+        "punctured": 0.0051506985910236835
+      }
+    },
+    {
+      "file": "21012020_094813image34142.jpg",
+      "ground_truth_labels": [
+        "broken_glass"
+      ],
+      "predicted_type": "broken_glass",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": true,
+      "end_to_end_match": true,
+      "inference_ms": 76.25624100182904,
+      "vehicle_score": 0.9923744369115083,
+      "damage_score": 0.8297845820729103,
+      "damage_type_scores": {
+        "scratch": 0.16101427376270294,
+        "dent": 0.07234001159667969,
+        "broken_glass": 0.6138401627540588,
+        "broken_lamp": 0.004769157152622938,
+        "missing_part": 0.007119087968021631,
+        "torn": 0.11384111642837524,
+        "punctured": 0.027076227590441704
+      }
+    },
+    {
+      "file": "03112020_151210image247624.jpg",
+      "ground_truth_labels": [
+        "missing_part",
+        "scratch"
+      ],
+      "predicted_type": "broken_glass",
+      "vehicle_accepted": true,
+      "damage_detected": false,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 98.51704000175232,
+      "vehicle_score": 0.9938333282740786,
+      "damage_score": 0.11298368540772678,
+      "damage_type_scores": {
+        "scratch": 0.012619181536138058,
+        "dent": 0.020156243816018105,
+        "broken_glass": 0.9061067700386047,
+        "broken_lamp": 0.0021928390488028526,
+        "missing_part": 0.05171353369951248,
+        "torn": 0.005466662347316742,
+        "punctured": 0.0017446327256038785
+      }
+    },
+    {
+      "file": "11069_14_55_38_7C18FECF.jpg",
+      "ground_truth_labels": [
+        "dent",
+        "punctured",
+        "scratch"
+      ],
+      "predicted_type": "torn",
+      "vehicle_accepted": true,
+      "damage_detected": false,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 72.53787299850956,
+      "vehicle_score": 0.9997592820833243,
+      "damage_score": 0.360961291937192,
+      "damage_type_scores": {
+        "scratch": 0.0005012902547605336,
+        "dent": 0.009229821152985096,
+        "broken_glass": 0.0004994177725166082,
+        "broken_lamp": 0.0043193260207772255,
+        "missing_part": 0.05013634264469147,
+        "torn": 0.9204251170158386,
+        "punctured": 0.014888640493154526
+      }
+    },
+    {
+      "file": "06012020_091533image951731.jpg",
+      "ground_truth_labels": [
+        "dent"
+      ],
+      "predicted_type": "dent",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": true,
+      "end_to_end_match": true,
+      "inference_ms": 73.7470480016782,
+      "vehicle_score": 0.9996465218771459,
+      "damage_score": 0.7531333671075634,
+      "damage_type_scores": {
+        "scratch": 0.046306345611810684,
+        "dent": 0.7386425137519836,
+        "broken_glass": 0.0037095434963703156,
+        "broken_lamp": 0.004225424490869045,
+        "missing_part": 0.01728161610662937,
+        "torn": 0.10544759780168533,
+        "punctured": 0.08438695967197418
+      }
+    },
+    {
+      "file": "ce88523d307dc823916c.jpg",
+      "ground_truth_labels": [
+        "missing_part"
+      ],
+      "predicted_type": "dent",
+      "vehicle_accepted": true,
+      "damage_detected": false,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 81.67942599538947,
+      "vehicle_score": 0.9991221707357398,
+      "damage_score": 0.3878903753822818,
+      "damage_type_scores": {
+        "scratch": 0.1211613267660141,
+        "dent": 0.5717115998268127,
+        "broken_glass": 0.1652822345495224,
+        "broken_lamp": 0.002798563102260232,
+        "missing_part": 0.05142911896109581,
+        "torn": 0.019083023071289062,
+        "punctured": 0.06853407621383667
+      }
+    },
+    {
+      "file": "22012020_084727image225296.jpg",
+      "ground_truth_labels": [
+        "torn"
+      ],
+      "predicted_type": "dent",
+      "vehicle_accepted": true,
+      "damage_detected": true,
+      "classification_only_match": false,
+      "end_to_end_match": false,
+      "inference_ms": 75.5546240034164,
+      "vehicle_score": 0.9998387401998047,
+      "damage_score": 0.7326523634320037,
+      "damage_type_scores": {
+        "scratch": 0.017050104215741158,
+        "dent": 0.6315979957580566,
+        "broken_glass": 0.0010605360148474574,
+        "broken_lamp": 0.029335012659430504,
+        "missing_part": 0.004949820693582296,
+        "torn": 0.13506928086280823,
+        "punctured": 0.18093723058700562
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "total_files": 13948,
+  "image_files": 13945,
+  "image_folders": {
+    "image\\image": 11621,
+    "validation\\validation": 2324
+  },
+  "file_extensions": {
+    ".json": 2,
+    ".jpg": 13945,
+    ".md": 1
+  },
+  "duplicate_image_basenames": {},
+  "annotations": [
+    {
+      "file": "0Train_via_annos.json",
+      "top_level_type": "dict",
+      "top_level_keys_sample": [
+        "01012020_172204image853193.jpg",
+        "01012020_172204image891741.jpg",
+        "01012020_172251image12370.jpg",
+        "01022020_083952image768902.jpg",
+        "01022020_102246image365727.jpg",
+        "01022020_102909image891067.jpg"
+      ],
+      "records": 11621,
+      "named_records": 11621,
+      "matched_unique_images": 11621,
+      "unmatched_or_ambiguous_count": 0,
+      "unmatched_or_ambiguous_examples": [],
+      "empty_region_records": 0,
+      "regions": 30046,
+      "classes_by_region": {
+        "mat_bo_phan": 2370,
+        "rach": 4546,
+        "mop_lom": 4709,
+        "tray_son": 12267,
+        "vo_kinh": 1824,
+        "thung": 2006,
+        "be_den": 2324
+      },
+      "multi_class_images": 5425,
+      "region_attributes": {},
+      "shape_types": {
+        "<unknown>": 30046
+      },
+      "unsupported_records": 0,
+      "record_sample": {
+        "keys": [
+          "name",
+          "regions"
+        ],
+        "filename": "01012020_172204image853193.jpg",
+        "first_region": {
+          "keys": [
+            "all_x",
+            "all_y",
+            "class"
+          ],
+          "class": "mat_bo_phan",
+          "region_attributes": null,
+          "shape_type": null
+        }
+      }
+    },
+    {
+      "file": "0Val_via_annos.json",
+      "top_level_type": "dict",
+      "top_level_keys_sample": [
+        "01022020_104459image894113.jpg",
+        "01022020_104510image892040.jpg",
+        "01022020_153342image229797.jpg",
+        "01042020_091351image21145.jpg",
+        "01092020_102550image661127.jpg",
+        "01102020_090107image683356.jpg"
+      ],
+      "records": 2324,
+      "named_records": 2324,
+      "matched_unique_images": 2324,
+      "unmatched_or_ambiguous_count": 0,
+      "unmatched_or_ambiguous_examples": [],
+      "empty_region_records": 0,
+      "regions": 6035,
+      "classes_by_region": {
+        "rach": 963,
+        "tray_son": 2380,
+        "vo_kinh": 397,
+        "mat_bo_phan": 448,
+        "thung": 417,
+        "mop_lom": 972,
+        "be_den": 458
+      },
+      "multi_class_images": 1125,
+      "region_attributes": {},
+      "shape_types": {
+        "<unknown>": 6035
+      },
+      "unsupported_records": 0,
+      "record_sample": {
+        "keys": [
+          "name",
+          "regions"
+        ],
+        "filename": "01022020_104459image894113.jpg",
+        "first_region": {
+          "keys": [
+            "all_x",
+            "all_y",
+            "class"
+          ],
+          "class": "rach",
+          "region_attributes": null,
+          "shape_type": null
+        }
+      }
+    }
+  ],
+  "image_check": "Pillow Image.verify (format/header checks, not full pixel decoding)",
+  "image_errors": [],
+  "annotated_unique_images": 13945,
+  "unannotated_images": 0,
+  "unannotated_examples": [],
+  "region_classes_total": {
+    "mat_bo_phan": 2818,
+    "rach": 5509,
+    "mop_lom": 5681,
+    "tray_son": 14647,
+    "vo_kinh": 2221,
+    "thung": 2423,
+    "be_den": 2782
+  },
+  "duplicate_annotation_record_images": 0,
+  "split_overlap": [
+    {
+      "left": "0Train_via_annos.json",
+      "right": "0Val_via_annos.json",
+      "shared_images": 0
+    }
+  ],
+  "image_dimensions_most_common": [
+    {
+      "width": 800,
+      "height": 600,
+      "count": 4491
+    },
+    {
+      "width": 2016,
+      "height": 1512,
+      "count": 4348
+    },
+    {
+      "width": 1632,
+      "height": 1224,
+      "count": 2793
+    },
+    {
+      "width": 1066,
+      "height": 600,
+      "count": 1125
+    },
+    {
+      "width": 204,
+      "height": 153,
+      "count": 304
+    },
+    {
+      "width": 1280,
+      "height": 960,
+      "count": 246
+    },
+    {
+      "width": 650,
+      "height": 500,
+      "count": 152
+    },
+    {
+      "width": 600,
+      "height": 800,
+      "count": 59
+    }
+  ]
+}

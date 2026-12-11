@@ -1,0 +1,4 @@
+CLM-SYN-001 covered automatic 1550.0 score= 0.05 checks= True
+CLM-SYN-002 undetermined human_review None score= 0.19 checks= True
+CLM-SYN-003 undetermined fraud_review None score= 0.9 checks= True
+CLM-SYN-004 not_covered automatic None score= 0.1 checks= True

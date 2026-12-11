@@ -1,0 +1,62 @@
+{
+  "run_utc": "2026-12-11T02:19:37.049756+00:00",
+  "scope": "Streamlit AppTest initial page and CLM-SYN-001; history off; CLIP explicitly off; offline; no live LLM/CLIP inference.",
+  "checks": [
+    {
+      "step": "initial page",
+      "exceptions": []
+    },
+    {
+      "step": "process default CLM-SYN-001",
+      "exceptions": []
+    }
+  ],
+  "initial_buttons": [
+    "Process claim",
+    "Clear claim history"
+  ],
+  "initial_selections": [
+    {
+      "label": "Claim",
+      "value": "CLM-SYN-001 \u00b7 normal collision"
+    },
+    {
+      "label": "Degrade the claim on purpose (robustness demo)",
+      "value": "None"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Eligible amount",
+      "value": "1550 EUR"
+    },
+    {
+      "label": "Fraud risk",
+      "value": "0.05"
+    },
+    {
+      "label": "Consistency",
+      "value": "consistent"
+    },
+    {
+      "label": "Evidence items",
+      "value": "18"
+    },
+    {
+      "label": "Processing time",
+      "value": "51 ms"
+    }
+  ],
+  "displayed_outcome": [
+    "The collision meets the supported policy checks. Eligible amount: 1850.00 EUR repair estimate minus 300.00 EUR deductible = 1550.00 EUR (minimum zero). [ev-workflow-assessment] [ev-form-policy-id] [ev-policy-record] [ev-form-incident-type] [ev-form-description] [ev-form-incident-date] [ev-pdf-estimate-amount] [ev-image-left-side-damage] [ev-contract-c-01] [ev-contract-c-05]"
+  ],
+  "status_messages": {
+    "success": [
+      "**COVERED** \u00b7 route: automatic"
+    ],
+    "warning": [],
+    "error": [],
+    "info": []
+  },
+  "passed": true
+}

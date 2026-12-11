@@ -1,0 +1,176 @@
+{
+  "prepared_utc": "2026-12-11T02:35:29.984072+00:00",
+  "branch": "BRANCH_tetouanelit",
+  "branch_status": "approved provisionally; exact registration unconfirmed",
+  "base_head": "17b29315e5c39803f9132e2d7d2c18d39eb42aaa",
+  "origin": "https://github.com/yahyamrabet268-code/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge.git",
+  "status": "Baseline proposed for approval; no staging, commit, push or submission",
+  "proposed_files_count": 30,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 152,
+      "sha256": "17a3593aba36ec14238cc43b514f56a274207c63ff339fb91875968bf43a834a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 305,
+      "sha256": "82f59f99967569e105085ac7d9850d0879e42d3604c68737ed42b10d3804c7be"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9893,
+      "sha256": "7c136688c0910d75d8526995d6eae91c397a25e20badc5fd1d9367a501edeeca"
+    },
+    {
+      "path": "app/streamlit_app.py",
+      "bytes": 24584,
+      "sha256": "d9310354555a146dea1217512e5e778ec22ffedb0823eb6c765575c67dc3c783"
+    },
+    {
+      "path": "docs/release-checklist.md",
+      "bytes": 8276,
+      "sha256": "b7ac4dfd51f27db80821021ad41f8eb8ba6c62dd4738fb3672380d90a96cde50"
+    },
+    {
+      "path": "docs/release-files.txt",
+      "bytes": 1111,
+      "sha256": "2c227081f37f8976a239f73e62212a5789d5ba6498c83213c24fca56d39d5013"
+    },
+    {
+      "path": "docs/vericlaim-report-review.md",
+      "bytes": 16063,
+      "sha256": "e609585742f00add767fec90c36e3a408ed9d153b5659d065243354e0bd55183"
+    },
+    {
+      "path": "results/release-2026-12-11/CLM-SYN-001.json",
+      "bytes": 11403,
+      "sha256": "7e8010cc20bfd9d96d8e770e0aa6b738fbdd884df296a5e0d717afe85066ec4e"
+    },
+    {
+      "path": "results/release-2026-12-11/CLM-SYN-002.json",
+      "bytes": 13356,
+      "sha256": "695a18b28279e225bc374c09f376277c71cae9ccb4baf439836f0dd6d420e46b"
+    },
+    {
+      "path": "results/release-2026-12-11/CLM-SYN-003.json",
+      "bytes": 20071,
+      "sha256": "527b2ed101cc284db8b5667a31c53d6a6ed70bd8c372550a70e082ec14ab0963"
+    },
+    {
+      "path": "results/release-2026-12-11/CLM-SYN-004.json",
+      "bytes": 12542,
+      "sha256": "bee8fb8b062df3e3877f4cd52204f7f8efd20f2d9e0297178368fe079462945e"
+    },
+    {
+      "path": "results/release-2026-12-11/expected-results-comparison.json",
+      "bytes": 1655,
+      "sha256": "6cf7143f2e0539ff3c49031f42e85240749d830ce8b1bfb375d135e5c253b2a0"
+    },
+    {
+      "path": "results/release-2026-12-11/official-schema-check.json",
+      "bytes": 4061,
+      "sha256": "64cd6664c57c6c4eb3675df545f901c44a168c1328ce460491e7f424a41cc279"
+    },
+    {
+      "path": "results/release-2026-12-11/official-schema-check.txt",
+      "bytes": 4213,
+      "sha256": "a3d4ceea36cf6005c2a0a03bd321af19d94ca8e97f41490b0e8c37b5bfe2aa2a"
+    },
+    {
+      "path": "results/release-2026-12-11/prior-app-checks.json",
+      "bytes": 4655,
+      "sha256": "250ec53830249342050c7059bbb0c0f29afe6551d97833b4cbca2994ef0ab593"
+    },
+    {
+      "path": "results/release-2026-12-11/prior-vehide-file-checks.json",
+      "bytes": 4360,
+      "sha256": "f8f5c43b4ec566b6acfe63977e903331bd8ce200c23d1a5531b3e43ff32e6f67"
+    },
+    {
+      "path": "results/release-2026-12-11/runtime.json",
+      "bytes": 333,
+      "sha256": "844374dc058f5ec65a66f1d720332a890832f08ed10bf6ab9c15b2891ae556e2"
+    },
+    {
+      "path": "results/release-2026-12-11/streamlit-smoke.json",
+      "bytes": 1586,
+      "sha256": "9d6ad4559033d683e4b60aeff0a31e73f580e15dcd5e51aa49fd70f86e8c86eb"
+    },
+    {
+      "path": "results/release-2026-12-11/streamlit-smoke.txt",
+      "bytes": 2089,
+      "sha256": "b5f12de83433e4a6a91d1f6f818c13c910f384e82da20f95ebd1b5b17f12e00f"
+    },
+    {
+      "path": "results/release-2026-12-11/synthetic-run.txt",
+      "bytes": 264,
+      "sha256": "d57819bbf9c9564035191604ad8a0ff09fafbf979989f752095787f26015ad65"
+    },
+    {
+      "path": "results/release-2026-12-11/synthetic-summary.json",
+      "bytes": 6823,
+      "sha256": "ed506e093e5feb5114dffbd633939c3fd324788128a58568624a3a58e4f4bad7"
+    },
+    {
+      "path": "results/release-2026-12-11/unit-tests-run.json",
+      "bytes": 254,
+      "sha256": "67c780d3f2354f0e401f4e469e0cf087595c1b66466fff6798bb9fa60b9733f3"
+    },
+    {
+      "path": "results/release-2026-12-11/unit-tests.txt",
+      "bytes": 9822,
+      "sha256": "8d5b171fa53049a426ef07ed43c6731a8f130e37fa1258055adf4b6cf3eca7d1"
+    },
+    {
+      "path": "results/vision-vehide-validation.json",
+      "bytes": 17459,
+      "sha256": "9c193d9dd752a95fa62f8b0fc59d282ba080325625c0bce8a3fba01c439e5a5c"
+    },
+    {
+      "path": "scripts/evaluate_vision_vehide.py",
+      "bytes": 9065,
+      "sha256": "4e89cd6177a80214c1ed312118935c833144244611ae51ff5522ff0d5cbe1b46"
+    },
+    {
+      "path": "src/vericlaim/checks.py",
+      "bytes": 16196,
+      "sha256": "c71098ab70202473d377f735121ee1cc53ec8af61a512eb814e528ca09f4c70c"
+    },
+    {
+      "path": "src/vericlaim/vision.py",
+      "bytes": 5373,
+      "sha256": "96b7d106a7a57b1aa8ee28bb248aba0619ef0aff880855f2bd8f8c97ebbb5363"
+    },
+    {
+      "path": "src/vericlaim/workflow.py",
+      "bytes": 19526,
+      "sha256": "e58405d1dfea597b28845883871764984bbb47805e346838af37065192eeef44"
+    },
+    {
+      "path": "tests/test_vision_evaluation.py",
+      "bytes": 7815,
+      "sha256": "0092c3e9bf7876785f7d2b98b34eacacb8b09f3ca50c0efb826112f08b69b3b3"
+    }
+  ],
+  "manifest_self_hash": "omitted to avoid recursive hashing",
+  "excluded_local_files": [
+    {
+      "path": "docs/vericlaim-report-review.pdf",
+      "sha256": "1deab11dc6adb58ebc26b6b4da762a1c6f93d8bf4c951ec7bba495c9a6994fc4",
+      "reason": "TEAM REVIEW DRAFT with unconfirmed submission details; preserved locally, excluded from baseline"
+    }
+  ],
+  "excluded_classes": [
+    "secrets/.env",
+    "real claim data",
+    "private emails",
+    "environments/caches",
+    "downloaded model weights",
+    "downloaded datasets",
+    "user queue/history"
+  ],
+  "test_evidence": "69 tests passed; 4/4 decision/route/payout checks; 3/4 complete required citation sets; no code changed after these checks",
+  "known_failed_requirement": "CLM-SYN-003 requires C-01 and C-04 but decision cites only C-04",
+  "step_two": "After verified baseline push only: maximum 15-minute trace; no AI-assisted code change without confirmed permission; second push requires separate approval"
+}

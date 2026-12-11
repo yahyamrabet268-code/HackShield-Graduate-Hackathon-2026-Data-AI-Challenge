@@ -1,0 +1,6 @@
+{
+  "command": "uv run --locked --extra llm --with-requirements requirements-app.txt python -B -m unittest discover -s tests -v",
+  "exit_code": 0,
+  "finished_utc": "2026-12-11T02:14:11.8352231Z",
+  "started_utc": "2026-12-11T02:13:59.2927142Z"
+}

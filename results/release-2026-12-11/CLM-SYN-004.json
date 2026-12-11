@@ -1,0 +1,343 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-SYN-004",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "claim": "The declared incident date is 2026-11-28.",
+        "confidence": 1.0,
+        "source_ref": "claim.json#/incident/date",
+        "attributes": {
+          "incident_date": "2026-11-28"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "claim": "The declared incident type is mechanical_failure.",
+        "confidence": 1.0,
+        "source_ref": "claim.json#/incident/type",
+        "attributes": {
+          "incident_type": "mechanical_failure"
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "claim": "The customer describes the incident as: \"Engine failure without a collision.\"",
+        "confidence": 1.0,
+        "source_ref": "claim.json#/incident/description",
+        "attributes": {
+          "description": "Engine failure without a collision."
+        }
+      },
+      {
+        "evidence_id": "ev-form-estimated-amount",
+        "source_type": "form",
+        "claim": "The customer declares an estimated amount of 3100 EUR.",
+        "confidence": 1.0,
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "attributes": {
+          "amount_eur": 3100.0
+        }
+      },
+      {
+        "evidence_id": "ev-form-policy-id",
+        "source_type": "form",
+        "claim": "The claim refers to policy POL-SYN-AUTO-004.",
+        "confidence": 1.0,
+        "source_ref": "claim.json#/policy_id",
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-004"
+        }
+      },
+      {
+        "evidence_id": "ev-form-attachments",
+        "source_type": "form",
+        "claim": "The claim contains 1 usable attachment(s).",
+        "confidence": 1.0,
+        "source_ref": "claim.json#/attachments",
+        "attributes": {
+          "files": [
+            {
+              "file": "repair-estimate.txt",
+              "kind": "document",
+              "role": "repair_estimate",
+              "sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191"
+            }
+          ],
+          "damage_photos": 0,
+          "repair_estimates": 1
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_type": "pdf",
+        "claim": "The repair estimate states a total amount of 1850 EUR.",
+        "confidence": 0.99,
+        "source_ref": "repair-estimate.txt#Montant total TTC",
+        "attributes": {
+          "amount_eur": 1850.0,
+          "raw": "1850 EUR"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_type": "pdf",
+        "claim": "The repair estimate is dated 2026-11-18.",
+        "confidence": 0.97,
+        "source_ref": "repair-estimate.txt#Date du devis",
+        "attributes": {
+          "document_date": "2026-11-18"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-zone",
+        "source_type": "pdf",
+        "claim": "The repair estimate covers these parts: aile avant gauche et portiere avant gauche.",
+        "confidence": 0.95,
+        "source_ref": "repair-estimate.txt#Zone",
+        "attributes": {
+          "zone": "aile avant gauche et portiere avant gauche"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-reference",
+        "source_type": "pdf",
+        "claim": "The repair estimate reference is DEV-001.",
+        "confidence": 0.97,
+        "source_ref": "repair-estimate.txt#Reference",
+        "attributes": {
+          "reference": "DEV-001"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-01",
+        "source_type": "contract",
+        "claim": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "confidence": 1.0,
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L3-L5",
+        "attributes": {
+          "clause_id": "C-01",
+          "source_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-02",
+        "source_type": "contract",
+        "claim": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "confidence": 1.0,
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L7-L9",
+        "attributes": {
+          "clause_id": "C-02",
+          "source_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-03",
+        "source_type": "contract",
+        "claim": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "confidence": 1.0,
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L11-L13",
+        "attributes": {
+          "clause_id": "C-03",
+          "source_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-04",
+        "source_type": "contract",
+        "claim": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "confidence": 1.0,
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L15-L17",
+        "attributes": {
+          "clause_id": "C-04",
+          "source_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-05",
+        "source_type": "contract",
+        "claim": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "confidence": 1.0,
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#L19-L21",
+        "attributes": {
+          "clause_id": "C-05",
+          "source_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-record",
+        "source_type": "contract",
+        "claim": "Policy POL-SYN-AUTO-004: effective 2026-01-01 through 2026-12-31; coverage ['third_party_liability']; deductible 0 EUR.",
+        "confidence": 1.0,
+        "source_ref": "data/synthetic-dataset/policies.json#/3",
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-004",
+          "product": "auto-basic",
+          "effective_from": "2026-01-01",
+          "effective_to": "2026-12-31",
+          "coverage": [
+            "third_party_liability"
+          ],
+          "deductible_eur": 0,
+          "source_sha256": "4736d865aeca8514da997436f7613849780348d4d497a7ea11f43578da4efac1"
+        }
+      },
+      {
+        "evidence_id": "ev-workflow-assessment",
+        "source_type": "form",
+        "claim": "Recorded intake and workflow assessment.",
+        "confidence": 1.0,
+        "source_ref": "EvidenceStore#/processing",
+        "attributes": {
+          "status": "complete",
+          "errors": [],
+          "review_flags": [],
+          "missing_documents": [],
+          "fraud": {
+            "score": 0.1,
+            "level": "low",
+            "signals": [
+              "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. (+0.05) [ev-form-incident-type, ev-pdf-estimate-zone]"
+            ],
+            "details": [
+              {
+                "code": "estimate_unrelated",
+                "weight": 0.05,
+                "description": "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim.",
+                "evidence_ids": [
+                  "ev-form-incident-type",
+                  "ev-pdf-estimate-zone"
+                ]
+              }
+            ],
+            "method": "rule-based noisy-OR",
+            "base_risk": 0.05,
+            "review_threshold": 0.6,
+            "disclaimer": "A fraud-risk score is not proof of fraud (clause C-04)."
+          },
+          "consistency": {
+            "status": "consistent",
+            "issues": [
+              "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. [ev-form-incident-type, ev-pdf-estimate-zone]"
+            ],
+            "details": [
+              {
+                "code": "estimate_unrelated",
+                "severity": "low",
+                "message": "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim.",
+                "evidence_ids": [
+                  "ev-form-incident-type",
+                  "ev-pdf-estimate-zone"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.1,
+      "level": "low",
+      "signals": [
+        "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. (+0.05) [ev-form-incident-type, ev-pdf-estimate-zone]"
+      ],
+      "details": [
+        {
+          "code": "estimate_unrelated",
+          "weight": 0.05,
+          "description": "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim.",
+          "evidence_ids": [
+            "ev-form-incident-type",
+            "ev-pdf-estimate-zone"
+          ]
+        }
+      ],
+      "method": "rule-based noisy-OR",
+      "base_risk": 0.05,
+      "review_threshold": 0.6,
+      "disclaimer": "A fraud-risk score is not proof of fraud (clause C-04)."
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": [
+        "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. [ev-form-incident-type, ev-pdf-estimate-zone]"
+      ],
+      "details": [
+        {
+          "code": "estimate_unrelated",
+          "severity": "low",
+          "message": "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim.",
+          "evidence_ids": [
+            "ev-form-incident-type",
+            "ev-pdf-estimate-zone"
+          ]
+        }
+      ]
+    },
+    "processing": {
+      "status": "complete",
+      "policy_id": "POL-SYN-AUTO-004",
+      "incident_type": "mechanical_failure",
+      "errors": [],
+      "missing_documents": [],
+      "review_flags": [],
+      "agents": {
+        "intake": {
+          "status": "ok",
+          "ms": 14.62,
+          "runs": 1
+        },
+        "form": {
+          "status": "ok",
+          "ms": 0.03,
+          "runs": 1
+        },
+        "document": {
+          "status": "ok",
+          "ms": 2.24,
+          "runs": 1
+        },
+        "checks": {
+          "status": "ok",
+          "ms": 0.08,
+          "runs": 1
+        }
+      },
+      "latency_ms": 19.22,
+      "raw_files_needed_downstream": false,
+      "workflow_latency_ms": 31.05
+    }
+  },
+  "decision": {
+    "claim_id": "CLM-SYN-004",
+    "decision": "not_covered",
+    "route": "automatic",
+    "fraud_score": 0.1,
+    "fraud_signals": [
+      "The repair estimate describes bodywork, not mechanical parts; it cannot be used to check this mechanical-failure claim. (+0.05) [ev-form-incident-type, ev-pdf-estimate-zone]"
+    ],
+    "fraud_level": "low",
+    "eligible_amount_eur": null,
+    "citations": [
+      "ev-workflow-assessment",
+      "ev-form-policy-id",
+      "ev-policy-record",
+      "ev-form-incident-type",
+      "ev-form-description",
+      "ev-form-incident-date",
+      "ev-pdf-estimate-zone",
+      "ev-contract-c-02"
+    ],
+    "clause_ids": [
+      "C-02"
+    ],
+    "confidence": 0.95,
+    "confidence_basis": "Zero for abstention; otherwise minimum cited extraction confidence. Uncalibrated.",
+    "needs_human_review": false,
+    "explanation": "Declared mechanical failure without an insured collision is excluded from collision_damage coverage. [ev-workflow-assessment] [ev-form-policy-id] [ev-policy-record] [ev-form-incident-type] [ev-form-description] [ev-form-incident-date] [ev-pdf-estimate-zone] [ev-contract-c-02]"
+  }
+}

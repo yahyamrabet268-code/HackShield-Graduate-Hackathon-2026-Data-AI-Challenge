@@ -207,8 +207,12 @@ def run_checks(store: EvidenceCollector, *, intake_blocking: bool = False) -> Ch
             issue("declared_damage_not_visible", "medium", message, ids)
             signal("declared_damage_not_visible", message, ids)
 
-    if description and assessed and any(w in plain(description) for w in _SEVERE_WORDS):
-        worst = max(assessed, key=lambda e: _SEVERITY_RANK[e.attributes["severity"]])
+    severity_assessed = [
+        e for e in assessed
+        if e.attributes.get("severity_basis") != "heuristic_from_damage_type_not_measured"
+    ]
+    if description and severity_assessed and any(w in plain(description) for w in _SEVERE_WORDS):
+        worst = max(severity_assessed, key=lambda e: _SEVERITY_RANK[e.attributes["severity"]])
         if _SEVERITY_RANK[worst.attributes["severity"]] < _SEVERITY_RANK["severe"]:
             ids = ["ev-form-description", worst.evidence_id]
             message = (f"The description reports major damage, but the photos show at most "
